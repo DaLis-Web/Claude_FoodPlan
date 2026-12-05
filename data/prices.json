@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T05:21:08.445Z",
+ "updatedAt": "2026-12-05T13:28:37.084Z",
  "stores": {
   "rimi": {
    "bulves": {
@@ -63,14 +63,14 @@
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/burokeliai-ir-kiti-sakniavaisiai/lietuviski-burokeliai-1-kg/p/920730"
    },
    "pomidorai": {
-    "title": "Pomidorų gabaliukai RIMI SMART, 400 g",
-    "price": 0.89,
-    "unitPrice": 2.22,
+    "title": "Raudonieji pomidorai su šakele, 1 kl., 1 kg",
+    "price": 2.74,
+    "unitPrice": 3.49,
     "unit": "kg",
     "oldPrice": null,
     "promo": false,
     "validUntil": null,
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/bakaleja/konservuotas-maistas/konservuoti-pomidorai/pomidoru-gabaliukai-rimi-smart-400-g/p/811405"
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/pomidorai/raudonieji-pomidorai-su-sakele-1-kl-1-kg/p/268771"
    },
    "agurkai": {
     "title": "Ilgavaisis agurkas RIMI, 300g",
@@ -83,14 +83,14 @@
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/agurkai/ilgavaisis-agurkas-rimi-300g/p/815307"
    },
    "paprikos": {
-    "title": "Raud. saldžiosios paprikos (80+),1kl,1kg",
-    "price": 2.1,
-    "unitPrice": 3.99,
+    "title": "Geltonos saldžiosios paprikos (80+mm),1kl,1kg",
+    "price": 1.75,
+    "unitPrice": 3.89,
     "unit": "kg",
     "oldPrice": null,
     "promo": false,
     "validUntil": null,
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/paprikos/raud-saldziosios-paprikos-80-1kl-1kg/p/269167"
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/paprikos/geltonos-saldziosios-paprikos-80-mm-1kl-1kg/p/209926"
    },
    "brokoliai": {
     "title": "Brokolis RIMI, 350 g",
@@ -563,14 +563,14 @@
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/duonos-gaminiai-/duona/juoda-duona/juoda-duona-bociu-800-g/p/4005638"
    },
    "batonas": {
-    "title": "Raikytas batonas RIMI SMART, 300 g",
-    "price": 0.32,
-    "unitPrice": 1.07,
+    "title": "Raikytas pieniškas XXL batonas, 500 g",
+    "price": 0.99,
+    "unitPrice": 1.98,
     "unit": "kg",
     "oldPrice": null,
     "promo": false,
     "validUntil": null,
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/duonos-gaminiai-/duona/batonas/raikytas-batonas-rimi-smart-300-g/p/814929"
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/duonos-gaminiai-/duona/batonas/raikytas-pieniskas-xxl-batonas-500-g/p/998793"
    },
    "tortilijos": {
     "title": "Kviet., kukur. tortilijos RIMI PLANET, 320 g",
@@ -723,14 +723,14 @@
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/bakaleja/prieskoniai/pipirai/malti-juodieji-pipirai-rimi-smart-15-g/p/812160"
    },
    "paprika_malta": {
-    "title": "Malta raudonoji saldžioji paprika SALDVA, 25g",
-    "price": 0.8,
-    "unitPrice": 32,
+    "title": "Malta saldžioji paprika TASTE FROM GARDEN,60g",
+    "price": 1.35,
+    "unitPrice": 22.5,
     "unit": "kg",
     "oldPrice": null,
     "promo": false,
     "validUntil": null,
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/bakaleja/prieskoniai/pipirai/malta-raudonoji-saldzioji-paprika-saldva-25g/p/154786"
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/bakaleja/prieskoniai/prieskoniai-ir-zoleles/malta-saldzioji-paprika-taste-from-garden-60g/p/1005587"
    },
    "kario": {
     "title": "Kario prieskoniai RIMI, 25g",
@@ -743,14 +743,14 @@
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/bakaleja/prieskoniai/prieskoniai-ir-zoleles/kario-prieskoniai-rimi-25g/p/814493"
    },
    "alus": {
-    "title": "Šviesusis KAUNO alus, 5 %, 0,5 l skardinė",
-    "price": 1.29,
-    "unitPrice": 2.58,
+    "title": "Alus PADERBORNER PILGER, 5,0 %, 0,5 l",
+    "price": 0.99,
+    "unitPrice": 1.98,
     "unit": "l",
     "oldPrice": null,
     "promo": false,
     "validUntil": null,
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/alkoholiniai-ir-nealkoholiniai-gerimai/alus/sviesus-alus/sviesusis-kauno-alus-5-0-5-l-skardine/p/1361961"
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/alkoholiniai-ir-nealkoholiniai-gerimai/alus/kitu-saliu-alus-ir-alaus-kokteiliai/alus-paderborner-pilger-5-0-0-5-l/p/1375724"
    },
    "alus_nealk": {
     "title": "Nealkoholinis alus BEERVILLE, 0,5l",
@@ -1256,6 +1256,26 @@
     "validUntil": null,
     "url": "/p/deluxe-pica-su-mocarela-kriausemis-ir-gorgonzola/p11007849"
    },
+   "majonezas": {
+    "title": "Majonezas „Lietuviškas be konservantų”",
+    "price": 1.99,
+    "unitPrice": 3.16,
+    "unit": "kg",
+    "oldPrice": null,
+    "promo": false,
+    "validUntil": null,
+    "url": "/p/majonezas-lietuviskas-be-konservantu/p11594266"
+   },
+   "lasisa": {
+    "title": "ŠVIEŽIA ŽUVIS Atlantinės lašišos filė",
+    "price": 12.49,
+    "unitPrice": null,
+    "unit": null,
+    "oldPrice": 16.99,
+    "promo": true,
+    "validUntil": null,
+    "url": "/p/sviezia-zuvis-atlantines-lasisos-file/p11461522"
+   },
    "grietine": {
     "title": "Pilos Grietinė 30 %",
     "price": 0.79,
@@ -1276,6 +1296,16 @@
     "validUntil": null,
     "url": "/p/deluxe-prancuziskas-kamambero-suris/p11008543"
    },
+   "sviestas": {
+    "title": "Pilos Sviestas 82 %",
+    "price": 0.79,
+    "unitPrice": 4.65,
+    "unit": "kg",
+    "oldPrice": null,
+    "promo": false,
+    "validUntil": null,
+    "url": "/p/pilos-sviestas-82/p11462903"
+   },
    "duona": {
     "title": "Tamsi duona su raugu ir medumi",
     "price": 1.25,
@@ -1295,23 +1325,163 @@
     "promo": false,
     "validUntil": null,
     "url": "/p/deluxe-akaciju-medus-su-koriu/p11030805"
+   },
+   "cukrus": {
+    "title": "Cukrus",
+    "price": 0.55,
+    "unitPrice": null,
+    "unit": null,
+    "oldPrice": null,
+    "promo": false,
+    "validUntil": null,
+    "url": "/p/cukrus/p11461764"
    }
   },
   "iki": {
-   "pomidorai": {
-    "title": "Rudieji vynuoginiai pomidoriukai, 250 g",
-    "price": 9.96,
-    "unitPrice": 9.96,
+   "grybai": {
+    "title": "Rudieji pievagrybiai, 250 g",
+    "price": 4.76,
+    "unitPrice": 4.76,
+    "unit": "kg",
+    "oldPrice": 6.76,
+    "promo": true,
+    "validUntil": null,
+    "url": null
+   },
+   "salotos": {
+    "title": "Salotos vazonėlyje LOLLO BIONDO, 1 vnt.",
+    "price": 1.29,
+    "unitPrice": 1.29,
+    "unit": "vnt",
+    "oldPrice": 1.49,
+    "promo": true,
+    "validUntil": null,
+    "url": null
+   },
+   "zalumynai": {
+    "title": "Krapai fasuoti IKI DERLIUS, 25 g",
+    "price": 27.599999999999998,
+    "unitPrice": 27.599999999999998,
     "unit": "kg",
     "oldPrice": null,
     "promo": false,
     "validUntil": null,
     "url": null
    },
+   "obuoliai": {
+    "title": "Obuoliai GOLDEN",
+    "price": 2.39,
+    "unitPrice": 2.39,
+    "unit": "kg",
+    "oldPrice": null,
+    "promo": false,
+    "validUntil": null,
+    "url": null
+   },
+   "vistienos_file": {
+    "title": "Šviežia viščiukų broilerių filė užauginta be antibiotikų, 500 g",
+    "price": 8.78,
+    "unitPrice": 8.78,
+    "unit": "kg",
+    "oldPrice": 10.98,
+    "promo": true,
+    "validUntil": null,
+    "url": null
+   },
+   "vistienos_slauneles": {
+    "title": "Vištienos šlaunelių šašlykas su česnakais ir žolelėmis",
+    "price": 7.99,
+    "unitPrice": 7.99,
+    "unit": "kg",
+    "oldPrice": null,
+    "promo": false,
+    "validUntil": null,
+    "url": null
+   },
+   "kumpis": {
+    "title": "Virtas pjaustytas jautienos kumpis, I r., 90 g",
+    "price": 31,
+    "unitPrice": 31,
+    "unit": "kg",
+    "oldPrice": null,
+    "promo": false,
+    "validUntil": null,
+    "url": null
+   },
+   "silke": {
+    "title": "Silkių filė EGLUTĖ, 300 g",
+    "price": 9.966666666666669,
+    "unitPrice": 9.966666666666669,
+    "unit": "kg",
+    "oldPrice": null,
+    "promo": false,
+    "validUntil": null,
+    "url": null
+   },
+   "mocarela": {
+    "title": "Tarkuotas sūris ROKIŠKIO MOZZARELLA, 43% rieb. s.m., 200 g",
+    "price": 11.95,
+    "unitPrice": 11.95,
+    "unit": "kg",
+    "oldPrice": 14.95,
+    "promo": true,
+    "validUntil": null,
+    "url": null
+   },
    "parmezanas": {
-    "title": "Kietasis sūris ROKIŠKIO GRAND, 37% riebumo, brandintas 12 mėn, 180 g",
-    "price": 19.944444444444443,
-    "unitPrice": 19.944444444444443,
+    "title": "Trupintas kietasis sūris DŽIUGAS (MILD), 40% rieb., 100 g",
+    "price": 24.900000000000002,
+    "unitPrice": 24.900000000000002,
+    "unit": "kg",
+    "oldPrice": null,
+    "promo": false,
+    "validUntil": null,
+    "url": null
+   },
+   "feta": {
+    "title": "Sūryminis sūris FETA GOURMET CHEESE, 43% rieb., 150 g",
+    "price": 21.933333333333334,
+    "unitPrice": 21.933333333333334,
+    "unit": "kg",
+    "oldPrice": null,
+    "promo": false,
+    "validUntil": null,
+    "url": null
+   },
+   "jautiena": {
+    "title": "Virtas pjaustytas jautienos kumpis, I r., 90 g",
+    "price": 31,
+    "unitPrice": 31,
+    "unit": "kg",
+    "oldPrice": null,
+    "promo": false,
+    "validUntil": null,
+    "url": null
+   },
+   "pienas": {
+    "title": "Ekologiškas pienas AUGA, 3,5% rieb., 1 l",
+    "price": 1.35,
+    "unitPrice": 1.35,
+    "unit": "l",
+    "oldPrice": 1.69,
+    "promo": true,
+    "validUntil": null,
+    "url": null
+   },
+   "varske": {
+    "title": "Varškė liesa ŽEMAITIJOS, 0,5% rieb.",
+    "price": 4.99,
+    "unitPrice": 4.99,
+    "unit": "kg",
+    "oldPrice": 6.75,
+    "promo": true,
+    "validUntil": null,
+    "url": null
+   },
+   "jogurtas": {
+    "title": "Jogurtas GRAIKIŠKA AMFORA, natūralus, 3,9 % rieb., 370 g",
+    "price": 5.378378378378378,
+    "unitPrice": 5.378378378378378,
     "unit": "kg",
     "oldPrice": null,
     "promo": false,
@@ -1319,9 +1489,49 @@
     "url": null
    },
    "suris": {
-    "title": "Kietasis sūris ROKIŠKIO GRAND, 37% riebumo, brandintas 12 mėn, 180 g",
-    "price": 19.944444444444443,
-    "unitPrice": 19.944444444444443,
+    "title": "Sūris IKI, 45% rieb., 200 g",
+    "price": 10.95,
+    "unitPrice": 10.95,
+    "unit": "kg",
+    "oldPrice": null,
+    "promo": false,
+    "validUntil": null,
+    "url": null
+   },
+   "sviestas": {
+    "title": "Sviestas ROKIŠKIO, 82% rieb., 200 g",
+    "price": 13.95,
+    "unitPrice": 13.95,
+    "unit": "kg",
+    "oldPrice": null,
+    "promo": false,
+    "validUntil": null,
+    "url": null
+   },
+   "avizos": {
+    "title": "Ekologiški avižų dribsniai DOBELE, 500 g",
+    "price": 3.98,
+    "unitPrice": 3.98,
+    "unit": "kg",
+    "oldPrice": null,
+    "promo": false,
+    "validUntil": null,
+    "url": null
+   },
+   "ryziai": {
+    "title": "BASMATI ryžiai GRALLA SELLA PREMIUM, 800 g",
+    "price": 2.9875,
+    "unitPrice": 2.9875,
+    "unit": "kg",
+    "oldPrice": 3.74,
+    "promo": true,
+    "validUntil": null,
+    "url": null
+   },
+   "makaronai": {
+    "title": "Makaronai rageliai CLEVER, 400 g",
+    "price": 0.7749999999999999,
+    "unitPrice": 0.7749999999999999,
     "unit": "kg",
     "oldPrice": null,
     "promo": false,
@@ -1329,9 +1539,19 @@
     "url": null
    },
    "duona": {
-    "title": "Duona skrudinimui TOSTE PROTEIN, 380 g",
-    "price": 5.763157894736842,
-    "unitPrice": 5.763157894736842,
+    "title": "Juoda raikyta duona su saulėgrąžomis JORĖ, 580 g",
+    "price": 4.293103448275863,
+    "unitPrice": 4.293103448275863,
+    "unit": "kg",
+    "oldPrice": null,
+    "promo": false,
+    "validUntil": null,
+    "url": null
+   },
+   "zirneliai": {
+    "title": "Šaldyti žalieji žirneliai BONDUELLE VAPEUR, 400 g",
+    "price": 6.975,
+    "unitPrice": 6.975,
     "unit": "kg",
     "oldPrice": null,
     "promo": false,
@@ -1339,7 +1559,7 @@
     "url": null
    },
    "alus": {
-    "title": "Šviesusis alus HEINEKEN (5%), 500 ml",
+    "title": "Alus ESTRELLA DAMM BARCELONA (4,8%), 500 ml",
     "price": 2.98,
     "unitPrice": 2.98,
     "unit": "l",
@@ -1349,41 +1569,41 @@
     "url": null
    },
    "alus_nealk": {
-    "title": "Šviesusis alus FORTAS TRADICINIS (6%), 1 l",
-    "price": 2.19,
-    "unitPrice": 2.19,
+    "title": "Alus ESTRELLA DAMM BARCELONA (4,8%), 500 ml",
+    "price": 2.98,
+    "unitPrice": 2.98,
     "unit": "l",
     "oldPrice": null,
     "promo": false,
-    "validUntil": null,
-    "url": null
-   },
-   "vanduo": {
-    "title": "Negazuotas natūralus mineralinis vanduo AKVILĖ, 1,5 l",
-    "price": 0.32666666666666666,
-    "unitPrice": 0.32666666666666666,
-    "unit": "l",
-    "oldPrice": 0.57,
-    "promo": true,
     "validUntil": null,
     "url": null
    },
    "gaivusis": {
-    "title": "Gazuotas gėrimas SPRITE, 2 l",
-    "price": 1.695,
-    "unitPrice": 1.695,
+    "title": "Aromatizuotas gaivusis gėrimas VICHY FRESH, 1,5 l",
+    "price": 0.7400000000000001,
+    "unitPrice": 0.7400000000000001,
+    "unit": "l",
+    "oldPrice": 1.06,
+    "promo": true,
+    "validUntil": null,
+    "url": null
+   },
+   "gira": {
+    "title": "Gira GUBERNIJOS RUGILĖ, 1,5 l",
+    "price": 1.5266666666666666,
+    "unitPrice": 1.5266666666666666,
     "unit": "l",
     "oldPrice": null,
     "promo": false,
     "validUntil": null,
     "url": null
    },
-   "riesutai": {
-    "title": "Žemės riešutai su paprikomis JĖGA, 200 g",
-    "price": 6.35,
-    "unitPrice": 6.35,
-    "unit": "kg",
-    "oldPrice": 8.45,
+   "ledai": {
+    "title": "Šokoladiniai valgomieji ledai su plakta grietinėle ir juodojo šokolado dribsniais BILLA, 1 l",
+    "price": 4.54,
+    "unitPrice": 4.54,
+    "unit": "l",
+    "oldPrice": 6.49,
     "promo": true,
     "validUntil": null,
     "url": null
@@ -1461,14 +1681,14 @@
     "url": "kon-lupti-pomidorai-extra-line-400-g-400-g-47684"
    },
    "agurkai": {
-    "title": "Užkandžių agurkai SPILVA (pjaustyti išilgai), 460 g",
-    "price": 2.39,
-    "unitPrice": 5.2,
+    "title": "Maj. padažas MĖSAINIAMS su mar. agurk., rūk. papr.,35% rieb., 480 g",
+    "price": 2.09,
+    "unitPrice": 4.35,
     "unit": "kg",
     "oldPrice": null,
     "promo": false,
     "validUntil": null,
-    "url": "uzkandziu-agurkai-spilva-pjaustyti-isilgai-460-g"
+    "url": "maj-padazas-mesainiams-su-mar-agurk-ruk-papr-35-proc-rieb-480-g"
    },
    "paprikos": {
     "title": "Baltos saldžiosios paprikos, 70-90 mm, 1 kg",
@@ -2295,31 +2515,31 @@
  "sources": {
   "rimi": {
    "name": "Rimi e-parduotuvė",
-   "updatedAt": "2026-12-04T05:21:08.445Z",
+   "updatedAt": "2026-12-05T13:28:37.084Z",
    "found": 89,
    "errors": 0
   },
   "norfa": {
    "name": "Norfa akcijos",
-   "updatedAt": "2026-12-04T05:21:08.445Z",
+   "updatedAt": "2026-12-05T13:28:37.084Z",
    "found": 33,
    "errors": 0
   },
   "lidl": {
    "name": "Lidl",
-   "updatedAt": "2026-12-04T05:21:08.445Z",
-   "found": 7,
+   "updatedAt": "2026-12-05T13:28:37.084Z",
+   "found": 11,
    "errors": 0
   },
   "iki": {
    "name": "IKI (LastMile)",
-   "updatedAt": "2026-12-04T05:21:08.445Z",
-   "found": 9,
+   "updatedAt": "2026-12-05T13:28:37.084Z",
+   "found": 27,
    "errors": 0
   },
   "maxima": {
    "name": "Barbora (Maxima)",
-   "updatedAt": "2026-12-04T05:21:08.445Z",
+   "updatedAt": "2026-12-05T13:28:37.084Z",
    "found": 90,
    "errors": 0
   }
