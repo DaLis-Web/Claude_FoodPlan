@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T13:28:37.084Z",
+ "updatedAt": "2026-12-06T13:41:14.277Z",
  "stores": {
   "rimi": {
    "bulves": {
@@ -83,14 +83,14 @@
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/agurkai/ilgavaisis-agurkas-rimi-300g/p/815307"
    },
    "paprikos": {
-    "title": "Geltonos saldžiosios paprikos (80+mm),1kl,1kg",
-    "price": 1.75,
-    "unitPrice": 3.89,
+    "title": "Raud. saldžiosios paprikos (80+),1kl,1kg",
+    "price": 2.1,
+    "unitPrice": 3.99,
     "unit": "kg",
     "oldPrice": null,
     "promo": false,
     "validUntil": null,
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/paprikos/geltonos-saldziosios-paprikos-80-mm-1kl-1kg/p/209926"
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/paprikos/raud-saldziosios-paprikos-80-1kl-1kg/p/269167"
    },
    "brokoliai": {
     "title": "Brokolis RIMI, 350 g",
@@ -105,10 +105,10 @@
    "cukinija": {
     "title": "Ekol. žalios cukinijos RIMI ECO, 1 vnt.",
     "price": 0.99,
-    "unitPrice": 4.95,
-    "unit": "kg",
-    "oldPrice": 1.99,
-    "promo": true,
+    "unitPrice": 0.99,
+    "unit": "vnt",
+    "oldPrice": null,
+    "promo": false,
     "validUntil": null,
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/moliugai-ir-cukinijos/ekol-zalios-cukinijos-rimi-eco-1-vnt-/p/916576"
    },
@@ -173,14 +173,14 @@
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/vaisiai-ir-uogos/citrinos/citrinos-mayer-1kl-c2-3-1-kg/p/969226"
    },
    "vistienos_file": {
-    "title": "Viščiukų krūtinėlių filė RIMI, 500 g",
-    "price": 3.99,
-    "unitPrice": 7.98,
+    "title": "Broilerių filė gabaliukai be antibiotikų,500g",
+    "price": 5.49,
+    "unitPrice": 10.98,
     "unit": "kg",
     "oldPrice": null,
     "promo": false,
     "validUntil": null,
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/mesa-ir-zuvis-/sviezia-paukstiena/vistiena/visciuku-krutineliu-file-rimi-500-g/p/813427"
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/mesa-ir-zuvis-/sviezia-paukstiena/vistiena/broileriu-file-gabaliukai-be-antibiotiku-500g/p/971720"
    },
    "vistienos_slauneles": {
     "title": "Višč. šlaunelės su nug. dal. RIMI SMART, 500g",
@@ -313,14 +313,14 @@
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/bakaleja/kruopos/ankstiniai/skaldyti-zirniai-rimi-smart-800-g/p/808414"
    },
    "mesainiu_bandeles": {
-    "title": "Mėsainių bandelės STREET FOOD, 160 g",
-    "price": 1.89,
-    "unitPrice": 11.81,
+    "title": "Brioche mėsainių bandelės, 280g",
+    "price": 3.29,
+    "unitPrice": 11.75,
     "unit": "kg",
     "oldPrice": null,
     "promo": false,
     "validUntil": null,
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/duonos-gaminiai-/duona/mesainiu-ir-porcijines-duoneles/mesainiu-bandeles-street-food-160-g/p/998805"
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/duonos-gaminiai-/duona/mesainiu-ir-porcijines-duoneles/brioche-mesainiu-bandeles-280g/p/946865"
    },
    "pomidoru_padazas": {
     "title": "TRADICINIS pomidorų padažas, 480g",
@@ -623,14 +623,14 @@
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/mesa-ir-zuvis-/apdorotos-zuvies-gaminiai/konservuota-zuvis-ir-juros-gerybes/smulk-tunas-savo-sultyse-rimi-smart-185-g/p/811479"
    },
    "medus": {
-    "title": "Įvairių augalų žiedų medus RIMI SMART, 1kg",
-    "price": 4.99,
-    "unitPrice": 4.99,
+    "title": "Skystas KORIO medus, 500 g",
+    "price": 3.79,
+    "unitPrice": 7.58,
     "unit": "kg",
     "oldPrice": null,
     "promo": false,
     "validUntil": null,
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/bakaleja/konservuotas-maistas/medus/ivairiu-augalu-ziedu-medus-rimi-smart-1kg/p/804962"
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/bakaleja/konservuotas-maistas/medus/skystas-korio-medus-500-g/p/183026"
    },
    "soju_padazas": {
     "title": "Sojų padažas KIKKOMAN, 1l",
@@ -743,14 +743,14 @@
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/bakaleja/prieskoniai/prieskoniai-ir-zoleles/kario-prieskoniai-rimi-25g/p/814493"
    },
    "alus": {
-    "title": "Alus PADERBORNER PILGER, 5,0 %, 0,5 l",
-    "price": 0.99,
-    "unitPrice": 1.98,
+    "title": "Alus KALNAPILIS Original, 5 %, 0,5 l",
+    "price": 1.09,
+    "unitPrice": 2.18,
     "unit": "l",
     "oldPrice": null,
     "promo": false,
     "validUntil": null,
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/alkoholiniai-ir-nealkoholiniai-gerimai/alus/kitu-saliu-alus-ir-alaus-kokteiliai/alus-paderborner-pilger-5-0-0-5-l/p/1375724"
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/alkoholiniai-ir-nealkoholiniai-gerimai/alus/sviesus-alus/alus-kalnapilis-original-5-0-5-l/p/1357070"
    },
    "alus_nealk": {
     "title": "Nealkoholinis alus BEERVILLE, 0,5l",
@@ -843,14 +843,14 @@
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/bakaleja/arbata/juodoji-arbata/juodoji-arbata-just-a-minute-20-x-1-4-g/p/140077"
    },
    "traskuciai": {
-    "title": "Traškučiai su grietine ir svogūnais OHO!,60g",
+    "title": "Traškučiai su krapais OHO!, 60g",
     "price": 0.65,
     "unitPrice": 10.83,
     "unit": "kg",
     "oldPrice": null,
     "promo": false,
     "validUntil": null,
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/saldumynai-ir-uzkandziai/uzkandziai/bulviu-traskuciai/traskuciai-su-grietine-ir-svogunais-oho-60g/p/170378"
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/saldumynai-ir-uzkandziai/uzkandziai/bulviu-traskuciai/traskuciai-su-krapais-oho-60g/p/170367"
    },
    "sokoladas": {
     "title": "Juodasis šokoladas Poesia 100g",
@@ -1860,16 +1860,6 @@
     "validUntil": null,
     "url": "saldyti-sibirietiski-koldunai-judex-su-mesos-idaru-2-kg"
    },
-   "krakmolas": {
-    "title": "Bulvių krakmolas EXTRA LINE, 400 g",
-    "price": 0.52,
-    "unitPrice": 1.3,
-    "unit": "kg",
-    "oldPrice": null,
-    "promo": false,
-    "validUntil": null,
-    "url": "bulviu-krakmolas-extra-line-400-g"
-   },
    "mocarela": {
     "title": "Mocarela sūryme FARM MILK, min. 45 % rieb., 200 g",
     "price": 0.79,
@@ -2081,14 +2071,14 @@
     "url": "naturalus-jogurtas-farm-milk-3-proc-rieb-400-g"
    },
    "suris": {
-    "title": "Tilžės sūris FARM MILK, 45 % rieb. s. m., 250 g",
-    "price": 1.19,
-    "unitPrice": 4.76,
+    "title": "Gaudos sūris FARM MILK, 45 % rieb. s. m., 1 kg",
+    "price": 4.79,
+    "unitPrice": 4.79,
     "unit": "kg",
     "oldPrice": null,
     "promo": false,
     "validUntil": null,
-    "url": "tilzes-suris-farm-milk-45-proc-rieb-s-m-250-g"
+    "url": "gaudos-suris-farm-milk-45-proc-rieb-s-m-1-kg"
    },
    "sviestas": {
     "title": "Sviestas FARM MILK, 82 % rieb., 180 g",
@@ -2515,21 +2505,21 @@
  "sources": {
   "rimi": {
    "name": "Rimi e-parduotuvė",
-   "updatedAt": "2026-12-05T13:28:37.084Z",
+   "updatedAt": "2026-12-06T13:41:14.277Z",
    "found": 89,
    "errors": 0
   },
   "norfa": {
    "name": "Norfa akcijos",
-   "updatedAt": "2026-12-05T13:28:37.084Z",
+   "updatedAt": "2026-12-06T13:41:14.277Z",
    "found": 33,
    "errors": 0
   },
   "lidl": {
    "name": "Lidl",
-   "updatedAt": "2026-12-05T13:28:37.084Z",
+   "updatedAt": "2026-12-06T13:41:14.277Z",
    "found": 11,
-   "errors": 0
+   "errors": 1
   },
   "iki": {
    "name": "IKI (LastMile)",
@@ -2539,8 +2529,8 @@
   },
   "maxima": {
    "name": "Barbora (Maxima)",
-   "updatedAt": "2026-12-05T13:28:37.084Z",
-   "found": 90,
+   "updatedAt": "2026-12-06T13:41:14.277Z",
+   "found": 89,
    "errors": 0
   }
  }
