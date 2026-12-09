@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T15:40:06.688Z",
+ "updatedAt": "2026-12-09T18:01:29.003Z",
  "stores": {
   "rimi": {
    "bulves": {
@@ -13,14 +13,14 @@
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/bulves/liet-bulves-gala-parol-kl-2-d-45-1-kg/p/244679"
    },
    "morkos": {
-    "title": "Fasuotos plautos morkos NKP, 500 g",
-    "price": 0.89,
-    "unitPrice": 1.78,
+    "title": "Lietuviškos plautos morkos, 1 kg",
+    "price": 0.32,
+    "unitPrice": 0.59,
     "unit": "kg",
     "oldPrice": null,
     "promo": false,
     "validUntil": null,
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/morkos/fasuotos-plautos-morkos-nkp-500-g/p/934118"
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/morkos/lietuviskos-plautos-morkos-1-kg/p/272768"
    },
    "svogunai": {
     "title": "Svogūnai d.40-60mm, kg",
@@ -45,7 +45,7 @@
    "kopustai": {
     "title": "Lietuviški baltagūžiai kopūstai, 1 kg",
     "price": 0.97,
-    "unitPrice": 0.97,
+    "unitPrice": 0.69,
     "unit": "kg",
     "oldPrice": null,
     "promo": false,
@@ -83,14 +83,14 @@
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/agurkai/ilgavaisis-agurkas-rimi-300g/p/815307"
    },
    "paprikos": {
-    "title": "Geltonos saldžiosios paprikos (80+mm),1kl,1kg",
-    "price": 1.75,
-    "unitPrice": 3.89,
+    "title": "Raud. saldžiosios paprikos (80+),1kl,1kg",
+    "price": 2.1,
+    "unitPrice": 3.99,
     "unit": "kg",
     "oldPrice": null,
     "promo": false,
     "validUntil": null,
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/paprikos/geltonos-saldziosios-paprikos-80-mm-1kl-1kg/p/209926"
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/paprikos/raud-saldziosios-paprikos-80-1kl-1kg/p/269167"
    },
    "brokoliai": {
     "title": "Brokolis RIMI, 350 g",
@@ -353,14 +353,14 @@
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/salotos-ir-ju-misiniai/spinatai-200-g/p/909368"
    },
    "jautiena": {
-    "title": "Atšaldyta jautienos kulninė,1 kg",
-    "price": 20.38,
-    "unitPrice": 8.49,
+    "title": "Smulk. kiauliena ir jautiena RIMI, 20%, 500 g",
+    "price": 3.39,
+    "unitPrice": 6.78,
     "unit": "kg",
     "oldPrice": null,
     "promo": false,
     "validUntil": null,
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/mesa-ir-zuvis-/sviezia-mesa/jautiena/atsaldyta-jautienos-kulnine-1-kg/p/995346"
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/mesa-ir-zuvis-/malta-mesa/smulk-kiauliena-ir-jautiena-rimi-20-500-g/p/807987"
    },
    "majonezas": {
     "title": "Majonezas RIMI SMART, 18 % rieb., 450 g",
@@ -613,14 +613,14 @@
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/bakaleja/kruopos/ankstiniai/avinzirniai-rimi-planet-400-g/p/816604"
    },
    "tunas": {
-    "title": "Smulkin.tunas savo sult.Northland, 425g",
+    "title": "Smulkin.tunas savo sult.RIMI SMART, 425g",
     "price": 2.99,
     "unitPrice": 10.03,
     "unit": "kg",
     "oldPrice": 4.49,
     "promo": true,
     "validUntil": null,
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/mesa-ir-zuvis-/apdorotos-zuvies-gaminiai/konservuota-zuvis-ir-juros-gerybes/smulkin-tunas-savo-sult-northland-425g/p/812675"
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/mesa-ir-zuvis-/apdorotos-zuvies-gaminiai/konservuota-zuvis-ir-juros-gerybes/smulkin-tunas-savo-sult-rimi-smart-425g/p/812675"
    },
    "medus": {
     "title": "Skystas KORIO medus, 500 g",
@@ -935,23 +935,33 @@
     "url": "https://www.norfa.lt/akcijos/"
    },
    "vistienos_slauneles": {
-    "title": "Viščiukų šlaunelių mėsa su serbentais ir goji uogomis PREMIUM, 500 g",
-    "price": 3.89,
-    "unitPrice": 7.78,
+    "title": "Virtas vištienos krūtinėlės filė arba šlaunelių mėsos kumpelis, 280 g",
+    "price": 1.71,
+    "unitPrice": 6.11,
     "unit": "kg",
-    "oldPrice": null,
+    "oldPrice": 2.29,
     "promo": true,
-    "validUntil": "2026-12-09",
+    "validUntil": "2027-01-04",
     "url": "https://www.norfa.lt/akcijos/"
    },
    "desreles": {
-    "title": "Sveriamos virtos KLAIPĖDOS pieniškos dešrelės, a. r., 1 kg",
-    "price": 2.59,
-    "unitPrice": 2.59,
+    "title": "Virtos HOT DOG dešrelės (2 rūšių), I r., 810 g, 910 g",
+    "price": 2.24,
+    "unitPrice": 2.46,
     "unit": "kg",
-    "oldPrice": 5.25,
+    "oldPrice": 2.99,
     "promo": true,
-    "validUntil": "2026-12-09",
+    "validUntil": "2027-01-04",
+    "url": "https://www.norfa.lt/akcijos/"
+   },
+   "kumpis": {
+    "title": "KLEBONIŠKAS keptas GIMTOJO KRAŠTO kiaulienos kumpis, 1 kg",
+    "price": 6.99,
+    "unitPrice": 6.99,
+    "unit": "kg",
+    "oldPrice": 10.89,
+    "promo": true,
+    "validUntil": "2027-01-04",
     "url": "https://www.norfa.lt/akcijos/"
    },
    "sonine": {
@@ -965,13 +975,13 @@
     "url": "https://www.norfa.lt/akcijos/"
    },
    "silke": {
-    "title": "Karštai rūkytos silkių nugarėlės DAUPARŲ ŽUVIS, 400 g",
-    "price": 2.09,
-    "unitPrice": 5.23,
+    "title": "Sveriama sūdyta SENOLĖS atlantinė silkė su galva, 1 kg",
+    "price": 3.99,
+    "unitPrice": 3.99,
     "unit": "kg",
-    "oldPrice": 2.99,
+    "oldPrice": 5.49,
     "promo": true,
-    "validUntil": "2026-12-09",
+    "validUntil": "2027-01-04",
     "url": "https://www.norfa.lt/akcijos/"
    },
    "koldunai": {
@@ -982,6 +992,16 @@
     "oldPrice": 7.99,
     "promo": true,
     "validUntil": "2026-12-09",
+    "url": "https://www.norfa.lt/akcijos/"
+   },
+   "pomidoru_padazas": {
+    "title": "KLASIKINIS SUSLAVIČIAUS pomidorų padažas, 500 g",
+    "price": 1.15,
+    "unitPrice": 2.3,
+    "unit": "kg",
+    "oldPrice": null,
+    "promo": true,
+    "validUntil": "2027-01-04",
     "url": "https://www.norfa.lt/akcijos/"
    },
    "kukuruzai": {
@@ -1005,13 +1025,13 @@
     "url": "https://www.norfa.lt/akcijos/"
    },
    "garstycios": {
-    "title": "Garstyčios su medumi ROLESKI, 175 g",
-    "price": 0.59,
-    "unitPrice": 3.37,
+    "title": "Garstyčios ROLESKI SAREPSKA, 275 g",
+    "price": 0.79,
+    "unitPrice": 2.87,
     "unit": "kg",
     "oldPrice": null,
     "promo": true,
-    "validUntil": "2026-12-09",
+    "validUntil": "2027-01-04",
     "url": "https://www.norfa.lt/akcijos/"
    },
    "lasisa": {
@@ -1045,13 +1065,13 @@
     "url": "https://www.norfa.lt/akcijos/"
    },
    "varske": {
-    "title": "Šaldyti virtų bulvių cepelinai su varškės įdaru DAGERA, 450 g",
-    "price": 1.45,
-    "unitPrice": 3.22,
+    "title": "PIEMENĖLIO biri varškė, liesa, 1 kg",
+    "price": 2.79,
+    "unitPrice": 2.79,
     "unit": "kg",
-    "oldPrice": 2.65,
+    "oldPrice": 4.49,
     "promo": true,
-    "validUntil": "2026-12-09",
+    "validUntil": "2027-01-04",
     "url": "https://www.norfa.lt/akcijos/"
    },
    "grietine": {
@@ -1075,23 +1095,23 @@
     "url": "https://www.norfa.lt/akcijos/"
    },
    "suris": {
-    "title": "PIEMENĖLIO sūris riekutėmis TILSIT, 400 g",
-    "price": 3.49,
-    "unitPrice": 8.73,
+    "title": "PIEMENĖLIO puskietis fermentinis sūris GOUDA, 45 % rieb. s. m., 200 g",
+    "price": 1.45,
+    "unitPrice": 7.25,
     "unit": "kg",
-    "oldPrice": 4.39,
+    "oldPrice": 1.69,
     "promo": true,
-    "validUntil": "2026-12-09",
+    "validUntil": "2027-01-04",
     "url": "https://www.norfa.lt/akcijos/"
    },
    "sviestas": {
-    "title": "Lydytas sviestas SAULUTĖ GOLDEN GHEE, 99,9% rieb., 500 g",
-    "price": 6.79,
-    "unitPrice": 13.58,
+    "title": "PIEMENĖLIO EXCELLENCE sviestas, 82% rieb., 200 g",
+    "price": 1.69,
+    "unitPrice": 8.45,
     "unit": "kg",
-    "oldPrice": 8.49,
+    "oldPrice": 2.49,
     "promo": true,
-    "validUntil": "2026-12-09",
+    "validUntil": "2027-01-04",
     "url": "https://www.norfa.lt/akcijos/"
    },
    "grietinele": {
@@ -1125,23 +1145,23 @@
     "url": "https://www.norfa.lt/akcijos/"
    },
    "miltai": {
-    "title": "KARALIŠKI miltai 405D MALSENA, 1,75 kg",
-    "price": 1.65,
-    "unitPrice": 0.94,
+    "title": "Kvietiniai miltai 405D EKSTRA KAUNO GRŪDAI, a. r., 1,75 kg",
+    "price": 1.35,
+    "unitPrice": 0.77,
     "unit": "kg",
     "oldPrice": null,
     "promo": true,
-    "validUntil": "2026-12-09",
+    "validUntil": "2027-01-04",
     "url": "https://www.norfa.lt/akcijos/"
    },
    "duona": {
-    "title": "PUSRYČIŲ duona skrudinimui MAŽIAU CUKRŲ, 500 g",
-    "price": 0.75,
-    "unitPrice": 1.5,
+    "title": "BARONŲ šviesi arba ŠVIESIOJI KAIMIŠKA raikyta duona, 700 g, 800 g",
+    "price": 0.99,
+    "unitPrice": 1.24,
     "unit": "kg",
-    "oldPrice": 1.25,
+    "oldPrice": 1.69,
     "promo": true,
-    "validUntil": "2026-12-09",
+    "validUntil": "2027-01-04",
     "url": "https://www.norfa.lt/akcijos/"
    },
    "batonas": {
@@ -1154,24 +1174,64 @@
     "validUntil": "2026-12-09",
     "url": "https://www.norfa.lt/akcijos/"
    },
-   "tunas": {
-    "title": "Tunų gabaliukai aliejuje arba sūryme ZIGMAS I LOVE SEAFOOD, 145 g",
-    "price": 1.99,
-    "unitPrice": 13.72,
+   "tortilijos": {
+    "title": "Tortilija LIETUVOS KEPĖJAS (3 rūšių), 360 g",
+    "price": 1.29,
+    "unitPrice": 3.58,
+    "unit": "kg",
+    "oldPrice": 1.99,
+    "promo": true,
+    "validUntil": "2027-01-04",
+    "url": "https://www.norfa.lt/akcijos/"
+   },
+   "pomidorai_konserv": {
+    "title": "Konservuoti pomidorai SANTOLINO, 400 g",
+    "price": 0.59,
+    "unitPrice": 1.48,
     "unit": "kg",
     "oldPrice": null,
     "promo": true,
-    "validUntil": "2026-12-09",
+    "validUntil": "2027-01-04",
+    "url": "https://www.norfa.lt/akcijos/"
+   },
+   "tunas": {
+    "title": "KĖDAINIŲ KONSERVŲ tuno užtepėlė sumuštiniams (2 rūšių), 280 g",
+    "price": 1.79,
+    "unitPrice": 6.39,
+    "unit": "kg",
+    "oldPrice": null,
+    "promo": true,
+    "validUntil": "2027-01-04",
+    "url": "https://www.norfa.lt/akcijos/"
+   },
+   "menke": {
+    "title": "Šaldyta rudagalvių menkių filė FJORD'S, be odos, 800 g",
+    "price": 4.59,
+    "unitPrice": 5.74,
+    "unit": "kg",
+    "oldPrice": 7.19,
+    "promo": true,
+    "validUntil": "2027-01-04",
+    "url": "https://www.norfa.lt/akcijos/"
+   },
+   "pipirai": {
+    "title": "Višt. filė kepsneliai apelsin. marinate arba šlaun. mėsa citr. ir pipirų marinate PARUOŠTA KEPTI, 500 g",
+    "price": 3.99,
+    "unitPrice": 7.98,
+    "unit": "kg",
+    "oldPrice": null,
+    "promo": true,
+    "validUntil": "2027-01-04",
     "url": "https://www.norfa.lt/akcijos/"
    },
    "vanduo": {
-    "title": "Gazuotas natūralus mineralinis arba stalo vanduo RASA (6 rūšių), 1,5 l",
+    "title": "Gazuotas natūralus mineralinis vanduo ŽALIA GIRIA (2 rūšių), 1,5 l",
     "price": 0.45,
     "unitPrice": 0.3,
     "unit": "l",
     "oldPrice": 0.75,
     "promo": true,
-    "validUntil": "2026-12-09",
+    "validUntil": "2027-01-04",
     "url": "https://www.norfa.lt/akcijos/"
    },
    "gaivusis": {
@@ -1195,13 +1255,13 @@
     "url": "https://www.norfa.lt/akcijos/"
    },
    "arbata": {
-    "title": "ŠIAURINIAI arba ARBATINIAI meduoliai JAVINĖ, 400 g",
-    "price": 1.41,
-    "unitPrice": 3.52,
+    "title": "Vaisinė arba žolelių arbata MOŽUMS (įv. rūšių), 20–40 g/pak.",
+    "price": 0.83,
+    "unitPrice": 20.75,
     "unit": "kg",
-    "oldPrice": 2.19,
+    "oldPrice": null,
     "promo": true,
-    "validUntil": "2026-12-09",
+    "validUntil": "2027-01-04",
     "url": "https://www.norfa.lt/akcijos/"
    },
    "traskuciai": {
@@ -1215,13 +1275,13 @@
     "url": "https://www.norfa.lt/akcijos/"
    },
    "sokoladas": {
-    "title": "Šokolado gabaliukai SCHOGETTEN MATCHA (2 rūšių), 100 g",
-    "price": 1.49,
-    "unitPrice": 14.9,
+    "title": "Šokoladas MILKA OREO COOKIES, 100 g arba ALPINE MILK, 90 g",
+    "price": 1.19,
+    "unitPrice": 13.22,
     "unit": "kg",
-    "oldPrice": 1.99,
+    "oldPrice": 2.19,
     "promo": true,
-    "validUntil": "2026-12-09",
+    "validUntil": "2027-01-04",
     "url": "https://www.norfa.lt/akcijos/"
    },
    "sausainiai": {
@@ -1232,6 +1292,16 @@
     "oldPrice": 0.99,
     "promo": true,
     "validUntil": "2026-12-09",
+    "url": "https://www.norfa.lt/akcijos/"
+   },
+   "riesutai": {
+    "title": "Kepinti makadamijų riešutai su įpjautu kevalu Y.E.S. (3 rūšių), 150 g",
+    "price": 2.19,
+    "unitPrice": 14.6,
+    "unit": "kg",
+    "oldPrice": 2.99,
+    "promo": true,
+    "validUntil": "2027-01-04",
     "url": "https://www.norfa.lt/akcijos/"
    }
   },
@@ -1621,14 +1691,14 @@
     "url": "bananai-nuo-20-cm-1-kg"
    },
    "vistienos_file": {
-    "title": "Šviežia viščiukų broilerių filė, užaugintų be antibiotikų, 500 g",
+    "title": "Lietuviška šviežia viščiukų broilerių filė WELL DONE, 500 g",
     "price": 3.99,
     "unitPrice": 7.98,
     "unit": "kg",
     "oldPrice": null,
-    "promo": true,
+    "promo": false,
     "validUntil": null,
-    "url": "sviezia-visciuku-broileriu-file-uzaugintu-be-antibiotiku-500-g"
+    "url": "lietuviska-sviezia-visciuku-broileriu-file-well-done-500-g"
    },
    "vistienos_slauneles": {
     "title": "Šviežios vištų šlaunelės WELL DONE, 500 g",
@@ -1731,14 +1801,14 @@
     "url": "mocarela-suryme-farm-milk-min-45-proc-rieb-200-g"
    },
    "parmezanas": {
-    "title": "Kietasis sūris QUATTROCENTO, 42,5 % rieb. s. m., 1 kg",
-    "price": 19.99,
-    "unitPrice": 19.99,
+    "title": "Kietasis sūris QUATTROCENTO GRANAROLO, 42,5 % rieb. s. m., 150 g",
+    "price": 3.29,
+    "unitPrice": 21.93,
     "unit": "kg",
     "oldPrice": null,
     "promo": false,
     "validUntil": null,
-    "url": "kietasis-suris-quattrocento-42-5-proc-rieb-s-m-1-kg"
+    "url": "kietasis-suris-quattrocento-granarolo-42-5-proc-rieb-s-m-150-g"
    },
    "feta": {
     "title": "Minkšt.sūris salotoms FARM MILK 40%,200g, 200 g",
@@ -1811,14 +1881,14 @@
     "url": "konservuoti-kukuruzai-extra-line-400-g"
    },
    "spinatai": {
-    "title": "Spagečiai DIVELLA su pomidorais ir špinatais, 500 g",
-    "price": 1.29,
-    "unitPrice": 2.58,
+    "title": "Burekas su sūriu ir špinatais, 85 g",
+    "price": 0.65,
+    "unitPrice": 7.65,
     "unit": "kg",
     "oldPrice": null,
     "promo": false,
     "validUntil": null,
-    "url": "spageciai-divella-su-pomidorais-ir-spinatais-500-g"
+    "url": "burekas-su-suriu-ir-spinatais-85-g"
    },
    "jautiena": {
     "title": "Ukrainietiški barščiai WELL DONE su baravykais ir jautiena, 480 g",
@@ -2211,14 +2281,14 @@
     "url": "karis-well-done-20-g"
    },
    "alus": {
-    "title": "Alus CRONUS PILSNER, 500 ml",
+    "title": "Šviesusis alus CRONUS, 500 ml",
     "price": 0.99,
     "unitPrice": 1.98,
     "unit": "l",
     "oldPrice": null,
     "promo": false,
     "validUntil": null,
-    "url": "alus-cronus-pilsner-500-ml"
+    "url": "sviesusis-alus-cronus-500-ml-51561"
    },
    "alus_nealk": {
     "title": "Nealkoholinis alus CRONUS, 500 ml",
@@ -2365,19 +2435,19 @@
  "sources": {
   "rimi": {
    "name": "Rimi e-parduotuvė",
-   "updatedAt": "2026-12-08T15:40:06.688Z",
+   "updatedAt": "2026-12-09T18:01:29.003Z",
    "found": 89,
    "errors": 0
   },
   "norfa": {
    "name": "Norfa akcijos",
-   "updatedAt": "2026-12-08T15:40:06.688Z",
-   "found": 34,
+   "updatedAt": "2026-12-09T18:01:29.003Z",
+   "found": 41,
    "errors": 0
   },
   "lidl": {
    "name": "Lidl",
-   "updatedAt": "2026-12-07T15:42:25.430Z",
+   "updatedAt": "2026-12-09T18:01:29.003Z",
    "found": 9,
    "errors": 0
   },
@@ -2389,7 +2459,7 @@
   },
   "maxima": {
    "name": "Barbora (Maxima)",
-   "updatedAt": "2026-12-08T15:40:06.688Z",
+   "updatedAt": "2026-12-09T18:01:29.003Z",
    "found": 90,
    "errors": 0
   }
