@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T19:52:10.206Z",
+ "updatedAt": "2026-12-11T21:02:18.991Z",
  "stores": {
   "rimi": {
    "bulves": {
@@ -83,14 +83,14 @@
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/agurkai/ilgavaisis-agurkas-rimi-300g/p/815307"
    },
    "paprikos": {
-    "title": "Raud. saldžiosios paprikos (80+),1kl,1kg",
-    "price": 2.1,
-    "unitPrice": 3.99,
+    "title": "Baltosios paprikos, 1 kl., 1 kg",
+    "price": 1.28,
+    "unitPrice": 2.55,
     "unit": "kg",
-    "oldPrice": null,
-    "promo": false,
+    "oldPrice": 2.99,
+    "promo": true,
     "validUntil": null,
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/paprikos/raud-saldziosios-paprikos-80-1kl-1kg/p/269167"
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/paprikos/baltosios-paprikos-1-kl-1-kg/p/221465"
    },
    "brokoliai": {
     "title": "Brokolis RIMI, 350 g",
@@ -123,14 +123,14 @@
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/grybai/pievagrybiai-grill-500-g/p/966993"
    },
    "salotos": {
-    "title": "Salotų mišinys PROVANSO RIMI, 150 g",
-    "price": 1.35,
-    "unitPrice": 9,
+    "title": "Plautų salotų mišinys FIT&EASY FAMILY, 150 g",
+    "price": 1.65,
+    "unitPrice": 11,
     "unit": "kg",
-    "oldPrice": 1.75,
-    "promo": true,
+    "oldPrice": null,
+    "promo": false,
     "validUntil": null,
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/salotos-ir-ju-misiniai/salotu-misinys-provanso-rimi-150-g/p/297792"
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/salotos-ir-ju-misiniai/plautu-salotu-misinys-fit-easy-family-150-g/p/918669"
    },
    "zalumynai": {
     "title": "Krapai RIMI, 50g",
@@ -168,7 +168,7 @@
     "unitPrice": 1.99,
     "unit": "kg",
     "oldPrice": null,
-    "promo": true,
+    "promo": false,
     "validUntil": null,
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/vaisiai-ir-uogos/citrinos/citrinos-mayer-1kl-c2-3-1-kg/p/969226"
    },
@@ -183,14 +183,14 @@
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/mesa-ir-zuvis-/sviezia-paukstiena/vistiena/visciuku-file-be-antibiotiku-rimi-500-g/p/816942"
    },
    "vistienos_slauneles": {
-    "title": "Višč. šlaunelės su nug. dal. RIMI SMART, 500g",
-    "price": 2.09,
-    "unitPrice": 4.18,
+    "title": "Viščiukų broilerių šlaunelės RIMI 500 g",
+    "price": 2.39,
+    "unitPrice": 4.78,
     "unit": "kg",
     "oldPrice": null,
     "promo": false,
     "validUntil": null,
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/mesa-ir-zuvis-/sviezia-paukstiena/vistiena/visc-slauneles-su-nug-dal-rimi-smart-500g/p/816017"
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/mesa-ir-zuvis-/sviezia-paukstiena/vistiena/visciuku-broileriu-slauneles-rimi-500-g/p/814728"
    },
    "malta_mesa": {
     "title": "Kiaulienos faršas, atšaldyt. RIMI SMART, 350G",
@@ -218,7 +218,7 @@
     "unitPrice": 4.16,
     "unit": "kg",
     "oldPrice": null,
-    "promo": true,
+    "promo": false,
     "validUntil": null,
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/mesa-ir-zuvis-/apdorotos-mesos-ir-paukstienos-gaminiai-/virtos-desreles/virtos-desreles-desrainiams-hot-dog-910-g/p/974536"
    },
@@ -228,7 +228,7 @@
     "unitPrice": 22.11,
     "unit": "kg",
     "oldPrice": null,
-    "promo": true,
+    "promo": false,
     "validUntil": null,
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/mesa-ir-zuvis-/apdorotos-mesos-ir-paukstienos-gaminiai-/virti-ir-kepti-mesos-gaminiai/virt-kalakut-kumpis-griez-biovela-ir-90g/p/292391"
    },
@@ -328,7 +328,7 @@
     "unitPrice": 3.52,
     "unit": "kg",
     "oldPrice": null,
-    "promo": true,
+    "promo": false,
     "validUntil": null,
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/bakaleja/padazai-garstycios-krienai/pomidoru-padazai-ir-pasta/tradicinis-pomidoru-padazas-480g/p/171232"
    },
@@ -648,7 +648,7 @@
     "unitPrice": 7.49,
     "unit": "kg",
     "oldPrice": null,
-    "promo": true,
+    "promo": false,
     "validUntil": null,
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/saldytas-maistas/saldyta-mesa-zuvis-ir-juru-gerybes/saldyta-zuvis/al-rud-menkiu-file-northland-msc-800-g/p/814567"
    },
@@ -658,7 +658,7 @@
     "unitPrice": 3.77,
     "unit": "kg",
     "oldPrice": null,
-    "promo": true,
+    "promo": false,
     "validUntil": null,
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/saldytas-maistas/saldytos-darzoves-vaisiai-ir-uogos/saldytos-darzoves-ir-darzoviu-misiniai/greitai-uzsaldyti-zirneliai-rimi-400-g/p/808614"
    },
@@ -668,7 +668,7 @@
     "unitPrice": 2.97,
     "unit": "kg",
     "oldPrice": null,
-    "promo": true,
+    "promo": false,
     "validUntil": null,
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/saldytas-maistas/saldytos-darzoves-vaisiai-ir-uogos/saldytos-darzoves-ir-darzoviu-misiniai/saldytas-triju-darzoviu-misinys-rimi-400-g/p/811170"
    },
@@ -678,7 +678,7 @@
     "unitPrice": 4.72,
     "unit": "kg",
     "oldPrice": null,
-    "promo": true,
+    "promo": false,
     "validUntil": null,
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/saldytas-maistas/saldytos-darzoves-vaisiai-ir-uogos/saldyti-vaisiai-ir-uogos/saldytos-braskes-rimi-400-g/p/811670"
    },
@@ -698,7 +698,7 @@
     "unitPrice": 0.39,
     "unit": "kg",
     "oldPrice": null,
-    "promo": true,
+    "promo": false,
     "validUntil": null,
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/bakaleja/prieskoniai/druska/valgomoji-druska-rimi-smart-1-kg/p/811466"
    },
@@ -718,7 +718,7 @@
     "unitPrice": 19.33,
     "unit": "kg",
     "oldPrice": null,
-    "promo": true,
+    "promo": false,
     "validUntil": null,
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/bakaleja/prieskoniai/pipirai/malti-juodieji-pipirai-rimi-smart-15-g/p/812160"
    },
@@ -728,7 +728,7 @@
     "unitPrice": 22.5,
     "unit": "kg",
     "oldPrice": null,
-    "promo": true,
+    "promo": false,
     "validUntil": null,
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/bakaleja/prieskoniai/prieskoniai-ir-zoleles/malta-saldzioji-paprika-taste-from-garden-60g/p/1005587"
    },
@@ -788,7 +788,7 @@
     "unitPrice": 0.17,
     "unit": "l",
     "oldPrice": null,
-    "promo": true,
+    "promo": false,
     "validUntil": null,
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/gerimai/vanduo/gazuotas-vanduo/gazuotas-geriamasis-vanduo-rimi-smart-1-5-l/p/1373948"
    },
@@ -828,19 +828,19 @@
     "unitPrice": 15.98,
     "unit": "kg",
     "oldPrice": null,
-    "promo": true,
+    "promo": false,
     "validUntil": null,
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/bakaleja/kava-ir-kakava/malta-kava/skrudinta-malta-kava-rimi-500-g/p/815716"
    },
    "arbata": {
-    "title": "Juod. arbata JUST A MINUTE LEMON, 20 x 1,4 g",
-    "price": 0.99,
-    "unitPrice": 35.36,
+    "title": "Juodoji arbata LIPTON YELLOW LABEL, 25 vnt",
+    "price": 1.99,
+    "unitPrice": 39.8,
     "unit": "kg",
     "oldPrice": null,
-    "promo": true,
+    "promo": false,
     "validUntil": null,
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/bakaleja/arbata/juodoji-arbata/juod-arbata-just-a-minute-lemon-20-x-1-4-g/p/140108"
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/bakaleja/arbata/juodoji-arbata/juodoji-arbata-lipton-yellow-label-25-vnt/p/129808"
    },
    "traskuciai": {
     "title": "Traškučiai su grietine ir svogūnais OHO!,60g",
@@ -848,7 +848,7 @@
     "unitPrice": 10.83,
     "unit": "kg",
     "oldPrice": null,
-    "promo": true,
+    "promo": false,
     "validUntil": null,
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/saldumynai-ir-uzkandziai/uzkandziai/bulviu-traskuciai/traskuciai-su-grietine-ir-svogunais-oho-60g/p/170378"
    },
@@ -868,7 +868,7 @@
     "unitPrice": 5.56,
     "unit": "kg",
     "oldPrice": null,
-    "promo": true,
+    "promo": false,
     "validUntil": null,
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/saldumynai-ir-uzkandziai/sausainiai-ir-vafliai/sausainiai/sausainiai-gaidelis-klasika-160-g/p/196892"
    },
@@ -878,7 +878,7 @@
     "unitPrice": 7.95,
     "unit": "kg",
     "oldPrice": null,
-    "promo": true,
+    "promo": false,
     "validUntil": null,
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/saldumynai-ir-uzkandziai/dziovinti-vaisiai-ir-riesutai/dziovinti-riesutai-pakuotese/zemes-riesutai-su-svogunais-jega-200g/p/152531"
    },
@@ -2341,14 +2341,14 @@
     "url": "apels-sultys-is-konc-well-done-pet-1-l"
    },
    "gaivusis": {
-    "title": "Gazuotas gėrimas PEPSI, 1.5 l",
-    "price": 1.19,
-    "unitPrice": 0.79,
+    "title": "Gazuotas gaivusis gėrimas VICHY FRESH BUBBLES, aviečių sk., 1.5 l",
+    "price": 1.49,
+    "unitPrice": 0.99,
     "unit": "l",
     "oldPrice": null,
-    "promo": true,
+    "promo": false,
     "validUntil": null,
-    "url": "gazuotas-gerimas-pepsi-1-5-l-90488"
+    "url": "gazuotas-gaivusis-gerimas-vichy-fresh-bubbles-avieciu-sk-1-5-l"
    },
    "gira": {
     "title": "Gira AMBER CITY, 1.5 l",
@@ -2435,19 +2435,19 @@
  "sources": {
   "rimi": {
    "name": "Rimi e-parduotuvė",
-   "updatedAt": "2026-12-10T19:52:10.206Z",
+   "updatedAt": "2026-12-11T21:02:18.991Z",
    "found": 89,
    "errors": 0
   },
   "norfa": {
    "name": "Norfa akcijos",
-   "updatedAt": "2026-12-10T19:52:10.206Z",
+   "updatedAt": "2026-12-11T21:02:18.991Z",
    "found": 41,
    "errors": 0
   },
   "lidl": {
    "name": "Lidl",
-   "updatedAt": "2026-12-10T19:52:10.206Z",
+   "updatedAt": "2026-12-11T21:02:18.991Z",
    "found": 9,
    "errors": 0
   },
@@ -2459,7 +2459,7 @@
   },
   "maxima": {
    "name": "Barbora (Maxima)",
-   "updatedAt": "2026-12-10T19:52:10.206Z",
+   "updatedAt": "2026-12-11T21:02:18.991Z",
    "found": 90,
    "errors": 0
   }
