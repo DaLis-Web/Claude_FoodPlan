@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T21:02:18.991Z",
+ "updatedAt": "2026-12-12T19:48:25.000Z",
  "stores": {
   "rimi": {
    "bulves": {
@@ -83,14 +83,14 @@
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/agurkai/ilgavaisis-agurkas-rimi-300g/p/815307"
    },
    "paprikos": {
-    "title": "Baltosios paprikos, 1 kl., 1 kg",
-    "price": 1.28,
-    "unitPrice": 2.55,
+    "title": "Geltonos saldžiosios paprikos (80+mm),1kl,1kg",
+    "price": 1.75,
+    "unitPrice": 3.89,
     "unit": "kg",
-    "oldPrice": 2.99,
-    "promo": true,
+    "oldPrice": null,
+    "promo": false,
     "validUntil": null,
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/paprikos/baltosios-paprikos-1-kl-1-kg/p/221465"
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/paprikos/geltonos-saldziosios-paprikos-80-mm-1kl-1kg/p/209926"
    },
    "brokoliai": {
     "title": "Brokolis RIMI, 350 g",
@@ -353,14 +353,14 @@
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/salotos-ir-ju-misiniai/spinatai-200-g/p/909368"
    },
    "jautiena": {
-    "title": "Atšaldyta jautienos kulninė,1 kg",
-    "price": 20.38,
-    "unitPrice": 8.49,
+    "title": "Smulk. kiauliena ir jautiena RIMI, 20%, 500 g",
+    "price": 3.39,
+    "unitPrice": 6.78,
     "unit": "kg",
     "oldPrice": null,
     "promo": false,
     "validUntil": null,
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/mesa-ir-zuvis-/sviezia-mesa/jautiena/atsaldyta-jautienos-kulnine-1-kg/p/995346"
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/mesa-ir-zuvis-/malta-mesa/smulk-kiauliena-ir-jautiena-rimi-20-500-g/p/807987"
    },
    "majonezas": {
     "title": "Majonezas RIMI SMART, 18 % rieb., 450 g",
@@ -563,14 +563,14 @@
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/duonos-gaminiai-/duona/juoda-duona/juoda-duona-bociu-800-g/p/4005638"
    },
    "batonas": {
-    "title": "Raikytas pieniškas XXL batonas, 500 g",
-    "price": 0.99,
-    "unitPrice": 1.98,
+    "title": "Raikytas batonas RIMI SMART, 300 g",
+    "price": 0.32,
+    "unitPrice": 1.07,
     "unit": "kg",
     "oldPrice": null,
     "promo": false,
     "validUntil": null,
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/duonos-gaminiai-/duona/batonas/raikytas-pieniskas-xxl-batonas-500-g/p/998793"
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/duonos-gaminiai-/duona/batonas/raikytas-batonas-rimi-smart-300-g/p/814929"
    },
    "tortilijos": {
     "title": "Kviet., kukur. tortilijos RIMI PLANET, 320 g",
@@ -1306,25 +1306,55 @@
    }
   },
   "lidl": {
-   "pomidorai": {
-    "title": "Smulkiavaisiai slyviniai pomidorai",
-    "price": 1.99,
-    "unitPrice": 5.98,
-    "unit": "kg",
-    "oldPrice": 2.99,
+   "bulves": {
+    "title": "Plautos bulvės",
+    "price": 0.69,
+    "unitPrice": null,
+    "unit": null,
+    "oldPrice": 0.89,
     "promo": true,
     "validUntil": null,
-    "url": "/p/smulkiavaisiai-slyviniai-pomidorai/p11029802"
+    "url": "/p/plautos-bulves/p11214367"
    },
-   "kumpis": {
-    "title": "Deluxe Serrano kumpis „Gran Reserva“",
+   "pomidorai": {
+    "title": "Vynuoginiai pomidorai su šakelėmis",
+    "price": 1.99,
+    "unitPrice": 3.98,
+    "unit": "kg",
+    "oldPrice": 3.99,
+    "promo": true,
+    "validUntil": null,
+    "url": "/p/vynuoginiai-pomidorai-su-sakelemis/p11151085"
+   },
+   "kiauliena": {
+    "title": "- Kiaulienos sprandinės pjausniai XXL",
     "price": 3.99,
-    "unitPrice": 26.6,
+    "unitPrice": 4.99,
+    "unit": "kg",
+    "oldPrice": 5.29,
+    "promo": true,
+    "validUntil": null,
+    "url": "/p/kiaulienos-sprandines-pjausniai-xxl/p11457582"
+   },
+   "desreles": {
+    "title": "Briedienos dešrelės",
+    "price": 4.49,
+    "unitPrice": 11.23,
     "unit": "kg",
     "oldPrice": null,
     "promo": false,
     "validUntil": null,
-    "url": "/p/deluxe-serrano-kumpis-gran-reserva/p11274013"
+    "url": "/p/briedienos-desreles/p11474803"
+   },
+   "silke": {
+    "title": "Silkės filė Matjes",
+    "price": 6.99,
+    "unitPrice": 21.84,
+    "unit": "kg",
+    "oldPrice": null,
+    "promo": false,
+    "validUntil": null,
+    "url": "/p/silkes-file-matjes/p11312705"
    },
    "mocarela": {
     "title": "Deluxe Pica su mocarela, kriaušėmis ir gorgonzola",
@@ -1355,6 +1385,16 @@
     "promo": true,
     "validUntil": null,
     "url": "/p/sviezia-zuvis-atlantines-lasisos-file/p11461522"
+   },
+   "kiausiniai": {
+    "title": "Kiaušinių baltymai",
+    "price": 1.29,
+    "unitPrice": 2.58,
+    "unit": "kg",
+    "oldPrice": null,
+    "promo": false,
+    "validUntil": null,
+    "url": "/p/kiausiniu-baltymai/p11314455"
    },
    "suris": {
     "title": "Deluxe Prancūziškas kamambero sūris",
@@ -1601,24 +1641,24 @@
     "url": "kon-lupti-pomidorai-extra-line-400-g-400-g-47684"
    },
    "agurkai": {
-    "title": "Ekologiškas ilgavaisis agurkas, 300 g",
-    "price": 1.39,
-    "unitPrice": 4.63,
+    "title": "Maj. padažas MĖSAINIAMS su mar. agurk., rūk. papr.,35% rieb., 480 g",
+    "price": 2.09,
+    "unitPrice": 4.35,
     "unit": "kg",
     "oldPrice": null,
     "promo": false,
     "validUntil": null,
-    "url": "ekologiskas-ilgavaisis-agurkas-300-g"
+    "url": "maj-padazas-mesainiams-su-mar-agurk-ruk-papr-35-proc-rieb-480-g"
    },
    "paprikos": {
-    "title": "Žalios saldžiosios paprikos, 70-90 mm, 1 kg",
-    "price": 3.39,
-    "unitPrice": 3.39,
+    "title": "Baltos saldžiosios paprikos, 70-90 mm, 1 kg",
+    "price": 2.99,
+    "unitPrice": 2.99,
     "unit": "kg",
     "oldPrice": null,
     "promo": false,
     "validUntil": null,
-    "url": "zalios-saldziosios-paprikos-70-90-mm-1-kg"
+    "url": "baltos-saldziosios-paprikos-70-90-mm-1-kg"
    },
    "brokoliai": {
     "title": "Brokolių salotos su ridikėliais, 1 kg",
@@ -2071,7 +2111,7 @@
     "url": "makaronai-pasaka-sraigteliai-400-g"
    },
    "miltai": {
-    "title": "Kvietiniai miltai (812D) KAUNO GRŪDAI, 2 kg",
+    "title": "Kvietiniai miltai (812D), 2 kg",
     "price": 0.89,
     "unitPrice": 0.45,
     "unit": "kg",
@@ -2435,21 +2475,21 @@
  "sources": {
   "rimi": {
    "name": "Rimi e-parduotuvė",
-   "updatedAt": "2026-12-11T21:02:18.991Z",
+   "updatedAt": "2026-12-12T19:48:25.000Z",
    "found": 89,
    "errors": 0
   },
   "norfa": {
    "name": "Norfa akcijos",
-   "updatedAt": "2026-12-11T21:02:18.991Z",
+   "updatedAt": "2026-12-12T19:48:25.000Z",
    "found": 41,
    "errors": 0
   },
   "lidl": {
    "name": "Lidl",
-   "updatedAt": "2026-12-11T21:02:18.991Z",
-   "found": 9,
-   "errors": 0
+   "updatedAt": "2026-12-12T19:48:25.000Z",
+   "found": 13,
+   "errors": 1
   },
   "iki": {
    "name": "IKI (LastMile)",
@@ -2459,7 +2499,7 @@
   },
   "maxima": {
    "name": "Barbora (Maxima)",
-   "updatedAt": "2026-12-11T21:02:18.991Z",
+   "updatedAt": "2026-12-12T19:48:25.000Z",
    "found": 90,
    "errors": 0
   }
