@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T15:28:36.971Z",
+ "updatedAt": "2026-12-17T11:03:19.506Z",
  "stores": {
   "rimi": {
    "bulves": {
@@ -123,14 +123,14 @@
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/grybai/pievagrybiai-grill-500-g/p/966993"
    },
    "salotos": {
-    "title": "Žaliosios lapinės salotos RIMI, 1vnt",
-    "price": 0.99,
-    "unitPrice": 9.9,
+    "title": "Plautų salotų mišinys FIT&EASY FAMILY, 150 g",
+    "price": 1.65,
+    "unitPrice": 11,
     "unit": "kg",
     "oldPrice": null,
-    "promo": false,
+    "promo": true,
     "validUntil": null,
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/salotos-ir-ju-misiniai/zaliosios-lapines-salotos-rimi-1vnt/p/815948"
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/salotos-ir-ju-misiniai/plautu-salotu-misinys-fit-easy-family-150-g/p/918669"
    },
    "zalumynai": {
     "title": "Krapai RIMI, 50g",
@@ -353,14 +353,14 @@
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/salotos-ir-ju-misiniai/spinatai-200-g/p/909368"
    },
    "jautiena": {
-    "title": "Pjaustyta jautienos kulninė su kaulu, fas.",
-    "price": 8.44,
-    "unitPrice": 12.99,
+    "title": "Smulk. kiauliena ir jautiena RIMI, 20%, 500 g",
+    "price": 3.39,
+    "unitPrice": 6.78,
     "unit": "kg",
     "oldPrice": null,
     "promo": false,
     "validUntil": null,
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/mesa-ir-zuvis-/sviezia-mesa/jautiena/pjaustyta-jautienos-kulnine-su-kaulu-fas-/p/275074"
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/mesa-ir-zuvis-/malta-mesa/smulk-kiauliena-ir-jautiena-rimi-20-500-g/p/807987"
    },
    "majonezas": {
     "title": "Majonezas RIMI SMART, 18 % rieb., 450 g",
@@ -462,10 +462,20 @@
     "validUntil": null,
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/pieno-produktai-ir-kiausiniai/jogurtai-ir-desertai/jogurtai-be-pagardu/graikiskas-jogurtas-be-priedu-rimi-400-g/p/808085"
    },
+   "suris": {
+    "title": "Sūris RIMI SMART TILSIT 45%, 250 g",
+    "price": 1.09,
+    "unitPrice": 4.36,
+    "unit": "kg",
+    "oldPrice": null,
+    "promo": false,
+    "validUntil": null,
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/pieno-produktai-ir-kiausiniai/suris/fermentiniai-suriai/suris-rimi-smart-tilsit-45-250-g/p/812217"
+   },
    "sviestas": {
     "title": "Sviestas RIMI SMART, 82 % riebumo, 180 g",
-    "price": 0.95,
-    "unitPrice": 5.28,
+    "price": 0.94,
+    "unitPrice": 5.22,
     "unit": "kg",
     "oldPrice": null,
     "promo": false,
@@ -624,8 +634,8 @@
    },
    "soju_padazas": {
     "title": "Sojų padažas KIKKOMAN, 1l",
-    "price": 10.49,
-    "unitPrice": 10.49,
+    "price": 10.99,
+    "unitPrice": 10.99,
     "unit": "l",
     "oldPrice": null,
     "promo": true,
@@ -2395,19 +2405,19 @@
  "sources": {
   "rimi": {
    "name": "Rimi e-parduotuvė",
-   "updatedAt": "2026-12-16T15:28:36.971Z",
-   "found": 88,
+   "updatedAt": "2026-12-17T11:03:19.506Z",
+   "found": 89,
    "errors": 0
   },
   "norfa": {
    "name": "Norfa akcijos",
-   "updatedAt": "2026-12-16T15:28:36.971Z",
+   "updatedAt": "2026-12-17T11:03:19.506Z",
    "found": 37,
    "errors": 0
   },
   "lidl": {
    "name": "Lidl",
-   "updatedAt": "2026-12-16T15:28:36.971Z",
+   "updatedAt": "2026-12-17T11:03:19.506Z",
    "found": 10,
    "errors": 0
   },
