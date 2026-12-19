@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T10:38:33.057Z",
+ "updatedAt": "2026-12-19T10:09:12.060Z",
  "stores": {
   "rimi": {
    "bulves": {
@@ -183,14 +183,14 @@
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/mesa-ir-zuvis-/sviezia-paukstiena/vistiena/visciuku-krutineliu-file-rimi-500-g/p/813427"
    },
    "vistienos_slauneles": {
-    "title": "Viščiukų broilerių šlaunelės RIMI 500 g",
-    "price": 2.49,
-    "unitPrice": 4.98,
+    "title": "Višč. šlaunelės su nug. dal. RIMI SMART, 500g",
+    "price": 2.09,
+    "unitPrice": 4.18,
     "unit": "kg",
     "oldPrice": null,
     "promo": false,
     "validUntil": null,
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/mesa-ir-zuvis-/sviezia-paukstiena/vistiena/visciuku-broileriu-slauneles-rimi-500-g/p/814728"
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/mesa-ir-zuvis-/sviezia-paukstiena/vistiena/visc-slauneles-su-nug-dal-rimi-smart-500g/p/816017"
    },
    "malta_mesa": {
     "title": "Kiaulienos faršas, atšaldyt. RIMI SMART, 350G",
@@ -463,14 +463,14 @@
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/pieno-produktai-ir-kiausiniai/jogurtai-ir-desertai/jogurtai-be-pagardu/graikiskas-jogurtas-be-priedu-rimi-400-g/p/808085"
    },
    "suris": {
-    "title": "Sūris RIMI SMART TILSIT 45%, 250 g",
-    "price": 1.09,
-    "unitPrice": 4.36,
+    "title": "Sūris RIMI SMART TILSIT, 45 % rieb., 1 kg",
+    "price": 1.58,
+    "unitPrice": 4.95,
     "unit": "kg",
     "oldPrice": null,
     "promo": false,
     "validUntil": null,
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/pieno-produktai-ir-kiausiniai/suris/fermentiniai-suriai/suris-rimi-smart-tilsit-45-250-g/p/812217"
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/pieno-produktai-ir-kiausiniai/suris/fermentiniai-suriai/suris-rimi-smart-tilsit-45-rieb-1-kg/p/814405"
    },
    "sviestas": {
     "title": "Sviestas RIMI SMART, 82 % riebumo, 180 g",
@@ -652,16 +652,6 @@
     "validUntil": null,
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/saldytas-maistas/saldyta-mesa-zuvis-ir-juru-gerybes/saldyta-zuvis/al-rud-menkiu-file-northland-msc-800-g/p/814567"
    },
-   "zirneliai": {
-    "title": "Greitai užšaldyti žirneliai RIMI, 400 g",
-    "price": 1.51,
-    "unitPrice": 3.77,
-    "unit": "kg",
-    "oldPrice": null,
-    "promo": true,
-    "validUntil": null,
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/saldytas-maistas/saldytos-darzoves-vaisiai-ir-uogos/saldytos-darzoves-ir-darzoviu-misiniai/greitai-uzsaldyti-zirneliai-rimi-400-g/p/808614"
-   },
    "darzoviu_misinys": {
     "title": "Šaldytas trijų daržovių mišinys RIMI, 400 g",
     "price": 1.19,
@@ -773,14 +763,14 @@
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/alkoholiniai-ir-nealkoholiniai-gerimai/nealkoholiniai-gerimai/nealkoholinis-sidras-ir-kokteiliai/nealk-obuoliu-sidras-volfas-engelman-0-5-l/p/1375422"
    },
    "vynas": {
-    "title": "Pusiau saus.put.vynas CIELO 10 ROSATO, 0,75l",
-    "price": 5.99,
-    "unitPrice": 7.99,
+    "title": "B. vynas PETER MERTES RIESLING, 11 %, 0,75l",
+    "price": 5.49,
+    "unitPrice": 7.32,
     "unit": "l",
     "oldPrice": null,
     "promo": false,
     "validUntil": null,
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/alkoholiniai-ir-nealkoholiniai-gerimai/vynas/putojantis-vynas/pusiau-saus-put-vynas-cielo-10-rosato-0-75l/p/7144039"
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/alkoholiniai-ir-nealkoholiniai-gerimai/vynas/baltasis-vynas/b-vynas-peter-mertes-riesling-11-0-75l/p/7044583"
    },
    "vanduo": {
     "title": "Gazuotas geriamasis vanduo RIMI SMART, 1,5 l",
@@ -833,14 +823,14 @@
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/bakaleja/kava-ir-kakava/malta-kava/skrudinta-malta-kava-rimi-500-g/p/815716"
    },
    "arbata": {
-    "title": "Juod. arbata JUST A MINUTE LEMON, 20 x 1,4 g",
-    "price": 0.99,
-    "unitPrice": 35.36,
+    "title": "Juodoji arbata LIPTON YELLOW LABEL, 25 vnt",
+    "price": 1.99,
+    "unitPrice": 39.8,
     "unit": "kg",
     "oldPrice": null,
     "promo": false,
     "validUntil": null,
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/bakaleja/arbata/juodoji-arbata/juod-arbata-just-a-minute-lemon-20-x-1-4-g/p/140108"
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/bakaleja/arbata/juodoji-arbata/juodoji-arbata-lipton-yellow-label-25-vnt/p/129808"
    },
    "traskuciai": {
     "title": "Traškučiai su grietine ir svogūnais OHO!,60g",
@@ -1346,15 +1336,25 @@
     "validUntil": null,
     "url": "/p/deluxe-pica-su-mocarela-kriausemis-ir-gorgonzola/p11007849"
    },
-   "lasisa": {
-    "title": "Lašišų filė žolelių ir česnakų marinate",
-    "price": 13.99,
+   "jautiena": {
+    "title": "Jautienos liežuvis",
+    "price": 6.99,
     "unitPrice": null,
     "unit": null,
     "oldPrice": null,
     "promo": false,
     "validUntil": null,
-    "url": "/p/lasisu-file-zoleliu-ir-cesnaku-marinate/p11313027"
+    "url": "/p/jautienos-liezuvis/p11592951"
+   },
+   "lasisa": {
+    "title": "ŠVIEŽIA ŽUVIS Atlantinės lašišos filė",
+    "price": 11.99,
+    "unitPrice": null,
+    "unit": null,
+    "oldPrice": 16.99,
+    "promo": true,
+    "validUntil": null,
+    "url": "/p/sviezia-zuvis-atlantines-lasisos-file/p11461522"
    },
    "kiausiniai": {
     "title": "Kiaušinių baltymai",
@@ -1366,6 +1366,16 @@
     "validUntil": null,
     "url": "/p/kiausiniu-baltymai/p11314455"
    },
+   "grietine": {
+    "title": "Grietinė",
+    "price": 1.99,
+    "unitPrice": 3.98,
+    "unit": "kg",
+    "oldPrice": null,
+    "promo": false,
+    "validUntil": null,
+    "url": "/p/grietine/p11461626"
+   },
    "suris": {
     "title": "Deluxe Prancūziškas kamambero sūris",
     "price": 3.29,
@@ -1376,6 +1386,16 @@
     "validUntil": null,
     "url": "/p/deluxe-prancuziskas-kamambero-suris/p11008543"
    },
+   "grietinele": {
+    "title": "PILOS Plakamoji grietinėlė",
+    "price": 0.89,
+    "unitPrice": 4.45,
+    "unit": "l",
+    "oldPrice": 1.15,
+    "promo": true,
+    "validUntil": null,
+    "url": "/p/pilos-plakamoji-grietinele/p11459357"
+   },
    "medus": {
     "title": "DELUXE Akacijų medus su koriu",
     "price": 9.99,
@@ -1385,6 +1405,16 @@
     "promo": false,
     "validUntil": null,
     "url": "/p/deluxe-akaciju-medus-su-koriu/p11030805"
+   },
+   "aliejus": {
+    "title": "Saulėgrąžų aliejus",
+    "price": 1.79,
+    "unitPrice": 1.99,
+    "unit": "l",
+    "oldPrice": null,
+    "promo": false,
+    "validUntil": null,
+    "url": "/p/saulegrazu-aliejus/p11454495"
    }
   },
   "iki": {
@@ -2425,21 +2455,21 @@
  "sources": {
   "rimi": {
    "name": "Rimi e-parduotuvė",
-   "updatedAt": "2026-12-18T10:38:33.057Z",
-   "found": 89,
-   "errors": 0
+   "updatedAt": "2026-12-19T10:09:12.060Z",
+   "found": 88,
+   "errors": 1
   },
   "norfa": {
    "name": "Norfa akcijos",
-   "updatedAt": "2026-12-18T10:38:33.057Z",
+   "updatedAt": "2026-12-19T10:09:12.060Z",
    "found": 39,
    "errors": 0
   },
   "lidl": {
    "name": "Lidl",
-   "updatedAt": "2026-12-18T10:38:33.057Z",
-   "found": 10,
-   "errors": 1
+   "updatedAt": "2026-12-19T10:09:12.060Z",
+   "found": 14,
+   "errors": 0
   },
   "iki": {
    "name": "IKI (LastMile)",
