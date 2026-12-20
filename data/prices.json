@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T10:09:12.060Z",
+ "updatedAt": "2026-12-20T10:14:24.531Z",
  "stores": {
   "rimi": {
    "bulves": {
@@ -353,14 +353,14 @@
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/salotos-ir-ju-misiniai/spinatai-200-g/p/909368"
    },
    "jautiena": {
-    "title": "Smulk. kiauliena ir jautiena RIMI, 20%, 500 g",
-    "price": 3.39,
-    "unitPrice": 6.78,
+    "title": "Atš. jautienos šonkauliai GRYNUOLIAI, 1 kg",
+    "price": 13.49,
+    "unitPrice": 8.99,
     "unit": "kg",
     "oldPrice": null,
     "promo": false,
     "validUntil": null,
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/mesa-ir-zuvis-/malta-mesa/smulk-kiauliena-ir-jautiena-rimi-20-500-g/p/807987"
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/mesa-ir-zuvis-/sviezia-mesa/jautiena/ats-jautienos-sonkauliai-grynuoliai-1-kg/p/4006691"
    },
    "majonezas": {
     "title": "Majonezas RIMI SMART, 18 % rieb., 450 g",
@@ -563,14 +563,14 @@
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/duonos-gaminiai-/duona/juoda-duona/juoda-duona-bociu-800-g/p/4005638"
    },
    "batonas": {
-    "title": "Raikytas pieniškas XXL batonas, 500 g",
-    "price": 0.79,
-    "unitPrice": 1.58,
+    "title": "Raikytas batonas RIMI SMART, 300 g",
+    "price": 0.32,
+    "unitPrice": 1.07,
     "unit": "kg",
-    "oldPrice": 0.99,
-    "promo": true,
+    "oldPrice": null,
+    "promo": false,
     "validUntil": null,
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/duonos-gaminiai-/duona/batonas/raikytas-pieniskas-xxl-batonas-500-g/p/998793"
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/duonos-gaminiai-/duona/batonas/raikytas-batonas-rimi-smart-300-g/p/814929"
    },
    "tortilijos": {
     "title": "Kviet., kukur. tortilijos RIMI PLANET, 320 g",
@@ -651,6 +651,16 @@
     "promo": false,
     "validUntil": null,
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/saldytas-maistas/saldyta-mesa-zuvis-ir-juru-gerybes/saldyta-zuvis/al-rud-menkiu-file-northland-msc-800-g/p/814567"
+   },
+   "zirneliai": {
+    "title": "Greitai užšaldyti žirneliai RIMI, 400 g",
+    "price": 1.51,
+    "unitPrice": 3.77,
+    "unit": "kg",
+    "oldPrice": null,
+    "promo": true,
+    "validUntil": null,
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/saldytas-maistas/saldytos-darzoves-vaisiai-ir-uogos/saldytos-darzoves-ir-darzoviu-misiniai/greitai-uzsaldyti-zirneliai-rimi-400-g/p/808614"
    },
    "darzoviu_misinys": {
     "title": "Šaldytas trijų daržovių mišinys RIMI, 400 g",
@@ -2455,19 +2465,19 @@
  "sources": {
   "rimi": {
    "name": "Rimi e-parduotuvė",
-   "updatedAt": "2026-12-19T10:09:12.060Z",
-   "found": 88,
-   "errors": 1
+   "updatedAt": "2026-12-20T10:14:24.531Z",
+   "found": 89,
+   "errors": 0
   },
   "norfa": {
    "name": "Norfa akcijos",
-   "updatedAt": "2026-12-19T10:09:12.060Z",
+   "updatedAt": "2026-12-20T10:14:24.531Z",
    "found": 39,
    "errors": 0
   },
   "lidl": {
    "name": "Lidl",
-   "updatedAt": "2026-12-19T10:09:12.060Z",
+   "updatedAt": "2026-12-20T10:14:24.531Z",
    "found": 14,
    "errors": 0
   },
