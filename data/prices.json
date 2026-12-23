@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T11:46:51.152Z",
+ "updatedAt": "2026-12-23T11:38:35.245Z",
  "stores": {
   "rimi": {
    "bulves": {
@@ -183,14 +183,14 @@
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/mesa-ir-zuvis-/sviezia-paukstiena/vistiena/visciuku-krutineliu-file-rimi-500-g/p/813427"
    },
    "vistienos_slauneles": {
-    "title": "Viščiukų broilerių šlaunelės RIMI 500 g",
-    "price": 2.49,
-    "unitPrice": 4.98,
+    "title": "Višč. šlaunelės su nug. dal. RIMI SMART, 500g",
+    "price": 2.09,
+    "unitPrice": 4.18,
     "unit": "kg",
     "oldPrice": null,
     "promo": false,
     "validUntil": null,
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/mesa-ir-zuvis-/sviezia-paukstiena/vistiena/visciuku-broileriu-slauneles-rimi-500-g/p/814728"
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/mesa-ir-zuvis-/sviezia-paukstiena/vistiena/visc-slauneles-su-nug-dal-rimi-smart-500g/p/816017"
    },
    "malta_mesa": {
     "title": "Kiaulienos faršas, atšaldyt. RIMI SMART, 350G",
@@ -353,14 +353,14 @@
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/salotos-ir-ju-misiniai/spinatai-200-g/p/909368"
    },
    "jautiena": {
-    "title": "Smulk. kiauliena ir jautiena RIMI, 20%, 500 g",
-    "price": 3.39,
-    "unitPrice": 6.78,
+    "title": "Atšaldyta jautienos kulninė,1 kg",
+    "price": 21.58,
+    "unitPrice": 8.99,
     "unit": "kg",
     "oldPrice": null,
     "promo": false,
     "validUntil": null,
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/mesa-ir-zuvis-/malta-mesa/smulk-kiauliena-ir-jautiena-rimi-20-500-g/p/807987"
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/mesa-ir-zuvis-/sviezia-mesa/jautiena/atsaldyta-jautienos-kulnine-1-kg/p/995346"
    },
    "majonezas": {
     "title": "Majonezas RIMI SMART, 18 % rieb., 450 g",
@@ -873,14 +873,14 @@
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/saldumynai-ir-uzkandziai/sausainiai-ir-vafliai/sausainiai/sausainiai-gaidelis-klasika-160-g/p/196892"
    },
    "riesutai": {
-    "title": "Žemės riešutai su svogūnais JĖGA, 200g",
+    "title": "Žemės riešutai su paprika JĖGA, 200g",
     "price": 1.59,
     "unitPrice": 7.95,
     "unit": "kg",
     "oldPrice": null,
     "promo": false,
     "validUntil": null,
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/saldumynai-ir-uzkandziai/dziovinti-vaisiai-ir-riesutai/dziovinti-riesutai-pakuotese/zemes-riesutai-su-svogunais-jega-200g/p/152531"
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/saldumynai-ir-uzkandziai/dziovinti-vaisiai-ir-riesutai/dziovinti-riesutai-pakuotese/zemes-riesutai-su-paprika-jega-200g/p/152152"
    },
    "ledai": {
     "title": "Vaniliniai ledai RIMI SMART 1l/500g",
@@ -2405,19 +2405,19 @@
  "sources": {
   "rimi": {
    "name": "Rimi e-parduotuvė",
-   "updatedAt": "2026-12-22T11:46:51.152Z",
+   "updatedAt": "2026-12-23T11:38:35.245Z",
    "found": 89,
    "errors": 0
   },
   "norfa": {
    "name": "Norfa akcijos",
-   "updatedAt": "2026-12-22T11:46:51.152Z",
+   "updatedAt": "2026-12-23T11:38:35.245Z",
    "found": 39,
    "errors": 0
   },
   "lidl": {
    "name": "Lidl",
-   "updatedAt": "2026-12-22T11:46:51.152Z",
+   "updatedAt": "2026-12-23T11:38:35.245Z",
    "found": 8,
    "errors": 0
   },
