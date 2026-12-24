@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T11:38:35.245Z",
+ "updatedAt": "2026-12-24T11:41:22.118Z",
  "stores": {
   "rimi": {
    "bulves": {
@@ -353,14 +353,14 @@
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/salotos-ir-ju-misiniai/spinatai-200-g/p/909368"
    },
    "jautiena": {
-    "title": "Atšaldyta jautienos kulninė,1 kg",
-    "price": 21.58,
-    "unitPrice": 8.99,
+    "title": "Smulk. kiauliena ir jautiena RIMI, 20%, 500 g",
+    "price": 3.39,
+    "unitPrice": 6.78,
     "unit": "kg",
     "oldPrice": null,
     "promo": false,
     "validUntil": null,
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/mesa-ir-zuvis-/sviezia-mesa/jautiena/atsaldyta-jautienos-kulnine-1-kg/p/995346"
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/mesa-ir-zuvis-/malta-mesa/smulk-kiauliena-ir-jautiena-rimi-20-500-g/p/807987"
    },
    "majonezas": {
     "title": "Majonezas RIMI SMART, 18 % rieb., 450 g",
@@ -743,14 +743,14 @@
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/bakaleja/prieskoniai/prieskoniai-ir-zoleles/kario-prieskoniai-rimi-25g/p/814493"
    },
    "alus": {
-    "title": "Alus PADERBORNER HELL, 5,1 %, 0,5 l",
-    "price": 0.99,
-    "unitPrice": 1.98,
+    "title": "Alus KALNAPILIS Original, 5 %, 0,5 l",
+    "price": 1.09,
+    "unitPrice": 2.18,
     "unit": "l",
     "oldPrice": null,
     "promo": false,
     "validUntil": null,
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/alkoholiniai-ir-nealkoholiniai-gerimai/alus/kitu-saliu-alus-ir-alaus-kokteiliai/alus-paderborner-hell-5-1-0-5-l/p/1375725"
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/alkoholiniai-ir-nealkoholiniai-gerimai/alus/sviesus-alus/alus-kalnapilis-original-5-0-5-l/p/1357070"
    },
    "alus_nealk": {
     "title": "Nealkoholinis alus BEERVILLE, 0,5l",
@@ -833,14 +833,14 @@
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/bakaleja/kava-ir-kakava/malta-kava/skrudinta-malta-kava-rimi-500-g/p/815716"
    },
    "arbata": {
-    "title": "Juodoji arbata LIPTON YELLOW LABEL, 25 vnt",
-    "price": 1.99,
-    "unitPrice": 39.8,
+    "title": "Juodoji arbata JUST A MINUTE, 20 x 1,4 g",
+    "price": 0.99,
+    "unitPrice": 35.36,
     "unit": "kg",
     "oldPrice": null,
     "promo": false,
     "validUntil": null,
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/bakaleja/arbata/juodoji-arbata/juodoji-arbata-lipton-yellow-label-25-vnt/p/129808"
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/bakaleja/arbata/juodoji-arbata/juodoji-arbata-just-a-minute-20-x-1-4-g/p/140077"
    },
    "traskuciai": {
     "title": "Traškučiai su grietine ir svogūnais OHO!,60g",
@@ -873,14 +873,14 @@
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/saldumynai-ir-uzkandziai/sausainiai-ir-vafliai/sausainiai/sausainiai-gaidelis-klasika-160-g/p/196892"
    },
    "riesutai": {
-    "title": "Žemės riešutai su paprika JĖGA, 200g",
+    "title": "Žemės riešutai su svogūnais JĖGA, 200g",
     "price": 1.59,
     "unitPrice": 7.95,
     "unit": "kg",
     "oldPrice": null,
     "promo": false,
     "validUntil": null,
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/saldumynai-ir-uzkandziai/dziovinti-vaisiai-ir-riesutai/dziovinti-riesutai-pakuotese/zemes-riesutai-su-paprika-jega-200g/p/152152"
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/saldumynai-ir-uzkandziai/dziovinti-vaisiai-ir-riesutai/dziovinti-riesutai-pakuotese/zemes-riesutai-su-svogunais-jega-200g/p/152531"
    },
    "ledai": {
     "title": "Vaniliniai ledai RIMI SMART 1l/500g",
@@ -2405,19 +2405,19 @@
  "sources": {
   "rimi": {
    "name": "Rimi e-parduotuvė",
-   "updatedAt": "2026-12-23T11:38:35.245Z",
+   "updatedAt": "2026-12-24T11:41:22.118Z",
    "found": 89,
    "errors": 0
   },
   "norfa": {
    "name": "Norfa akcijos",
-   "updatedAt": "2026-12-23T11:38:35.245Z",
+   "updatedAt": "2026-12-24T11:41:22.118Z",
    "found": 39,
    "errors": 0
   },
   "lidl": {
    "name": "Lidl",
-   "updatedAt": "2026-12-23T11:38:35.245Z",
+   "updatedAt": "2026-12-24T11:41:22.118Z",
    "found": 8,
    "errors": 0
   },
