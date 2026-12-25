@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T11:41:22.118Z",
+ "updatedAt": "2026-12-25T11:38:32.345Z",
  "stores": {
   "rimi": {
    "bulves": {
@@ -73,14 +73,14 @@
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/bakaleja/konservuotas-maistas/konservuoti-pomidorai/pomidoru-gabaliukai-rimi-smart-400-g/p/811405"
    },
    "agurkai": {
-    "title": "Ilgavaisis agurkas RIMI, 300g",
-    "price": 0.95,
-    "unitPrice": 3.17,
+    "title": "Mar. agurkai KKF su med., garst. 680 / 340 g",
+    "price": 2.99,
+    "unitPrice": 4.4,
     "unit": "kg",
-    "oldPrice": 0.99,
-    "promo": true,
+    "oldPrice": null,
+    "promo": false,
     "validUntil": null,
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/agurkai/ilgavaisis-agurkas-rimi-300g/p/815307"
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/bakaleja/konservuotas-maistas/konservuoti-agurkai/mar-agurkai-kkf-su-med-garst-680-340-g/p/1023585"
    },
    "paprikos": {
     "title": "Raud. saldžiosios paprikos (80+),1kl,1kg",
@@ -123,14 +123,14 @@
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/grybai/pievagrybiai-rimi-250-g/p/297915"
    },
    "salotos": {
-    "title": "Žaliosios lapinės salotos RIMI, 1vnt",
-    "price": 0.99,
-    "unitPrice": 9.9,
+    "title": "Plautų salotų mišinys FIT&EASY FAMILY, 300 g",
+    "price": 2.85,
+    "unitPrice": 9.5,
     "unit": "kg",
     "oldPrice": null,
-    "promo": false,
+    "promo": true,
     "validUntil": null,
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/salotos-ir-ju-misiniai/zaliosios-lapines-salotos-rimi-1vnt/p/815948"
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/salotos-ir-ju-misiniai/plautu-salotu-misinys-fit-easy-family-300-g/p/988174"
    },
    "zalumynai": {
     "title": "Krapai RIMI, 50g",
@@ -143,14 +143,14 @@
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/prieskonines-darzoves-ir-zoleles/krapai-rimi-50g/p/817298"
    },
    "obuoliai": {
-    "title": "Obuoliai Champion, 1 kl., 1 kg",
-    "price": 0.5,
-    "unitPrice": 0.89,
+    "title": "Obuoliai RED JONAPRINCE, 1 kl.,1kg",
+    "price": 0.99,
+    "unitPrice": 1.59,
     "unit": "kg",
     "oldPrice": null,
     "promo": false,
     "validUntil": null,
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/vaisiai-ir-uogos/obuoliai-/obuoliai-champion-1-kl-1-kg/p/269163"
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/vaisiai-ir-uogos/obuoliai-/obuoliai-red-jonaprince-1-kl-1kg/p/955108"
    },
    "bananai": {
     "title": "Bananai Cavendish, 20+cm , 1kg",
@@ -965,13 +965,13 @@
     "url": "https://www.norfa.lt/akcijos/"
    },
    "silke": {
-    "title": "Sveriama sūdyta atlantinė silkė su galva, 1 kg",
-    "price": 3.79,
-    "unitPrice": 3.79,
+    "title": "Sveriama sūdyta SENOLĖS atlantinė silkė su galva, 1 kg",
+    "price": 3.99,
+    "unitPrice": 3.99,
     "unit": "kg",
-    "oldPrice": null,
+    "oldPrice": 5.49,
     "promo": true,
-    "validUntil": "2026-12-24",
+    "validUntil": "2027-01-04",
     "url": "https://www.norfa.lt/akcijos/"
    },
    "koldunai": {
@@ -2405,19 +2405,19 @@
  "sources": {
   "rimi": {
    "name": "Rimi e-parduotuvė",
-   "updatedAt": "2026-12-24T11:41:22.118Z",
+   "updatedAt": "2026-12-25T11:38:32.345Z",
    "found": 89,
    "errors": 0
   },
   "norfa": {
    "name": "Norfa akcijos",
-   "updatedAt": "2026-12-24T11:41:22.118Z",
+   "updatedAt": "2026-12-25T11:38:32.345Z",
    "found": 39,
    "errors": 0
   },
   "lidl": {
    "name": "Lidl",
-   "updatedAt": "2026-12-24T11:41:22.118Z",
+   "updatedAt": "2026-12-25T11:38:32.345Z",
    "found": 8,
    "errors": 0
   },
