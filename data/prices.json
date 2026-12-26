@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T11:38:32.345Z",
+ "updatedAt": "2026-12-26T11:05:24.454Z",
  "stores": {
   "rimi": {
    "bulves": {
@@ -73,24 +73,24 @@
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/bakaleja/konservuotas-maistas/konservuoti-pomidorai/pomidoru-gabaliukai-rimi-smart-400-g/p/811405"
    },
    "agurkai": {
-    "title": "Mar. agurkai KKF su med., garst. 680 / 340 g",
-    "price": 2.99,
-    "unitPrice": 4.4,
+    "title": "Ilgavaisis agurkas RIMI, 300g",
+    "price": 0.95,
+    "unitPrice": 3.17,
     "unit": "kg",
-    "oldPrice": null,
-    "promo": false,
+    "oldPrice": 0.99,
+    "promo": true,
     "validUntil": null,
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/bakaleja/konservuotas-maistas/konservuoti-agurkai/mar-agurkai-kkf-su-med-garst-680-340-g/p/1023585"
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/agurkai/ilgavaisis-agurkas-rimi-300g/p/815307"
    },
    "paprikos": {
-    "title": "Raud. saldžiosios paprikos (80+),1kl,1kg",
-    "price": 2.42,
-    "unitPrice": 4.49,
+    "title": "Geltonos saldžiosios paprikos (80+mm),1kl,1kg",
+    "price": 1.75,
+    "unitPrice": 3.89,
     "unit": "kg",
     "oldPrice": null,
     "promo": false,
     "validUntil": null,
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/paprikos/raud-saldziosios-paprikos-80-1kl-1kg/p/269167"
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/paprikos/geltonos-saldziosios-paprikos-80-mm-1kl-1kg/p/209926"
    },
    "brokoliai": {
     "title": "Brokolis RIMI, 350 g",
@@ -123,14 +123,14 @@
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/grybai/pievagrybiai-rimi-250-g/p/297915"
    },
    "salotos": {
-    "title": "Plautų salotų mišinys FIT&EASY FAMILY, 300 g",
-    "price": 2.85,
-    "unitPrice": 9.5,
+    "title": "Žaliosios lapinės salotos RIMI, 1vnt",
+    "price": 0.99,
+    "unitPrice": 9.9,
     "unit": "kg",
     "oldPrice": null,
-    "promo": true,
+    "promo": false,
     "validUntil": null,
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/salotos-ir-ju-misiniai/plautu-salotu-misinys-fit-easy-family-300-g/p/988174"
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/salotos-ir-ju-misiniai/zaliosios-lapines-salotos-rimi-1vnt/p/815948"
    },
    "zalumynai": {
     "title": "Krapai RIMI, 50g",
@@ -143,14 +143,14 @@
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/prieskonines-darzoves-ir-zoleles/krapai-rimi-50g/p/817298"
    },
    "obuoliai": {
-    "title": "Obuoliai RED JONAPRINCE, 1 kl.,1kg",
-    "price": 0.99,
-    "unitPrice": 1.59,
+    "title": "Obuoliai Champion, 1 kl., 1 kg",
+    "price": 0.5,
+    "unitPrice": 0.89,
     "unit": "kg",
     "oldPrice": null,
     "promo": false,
     "validUntil": null,
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/vaisiai-ir-uogos/obuoliai-/obuoliai-red-jonaprince-1-kl-1kg/p/955108"
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/vaisiai-ir-uogos/obuoliai-/obuoliai-champion-1-kl-1-kg/p/269163"
    },
    "bananai": {
     "title": "Bananai Cavendish, 20+cm , 1kg",
@@ -603,14 +603,14 @@
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/bakaleja/konservuotas-maistas/konservuoti-avinzirniai-pupeles-ir-lesiai/raudonosios-pupeles-rimi-400-g-240-g/p/808449"
    },
    "avinzirniai": {
-    "title": "Avinžirniai RIMI PLANET, 400 g",
-    "price": 1.19,
-    "unitPrice": 2.97,
+    "title": "Virti avinžirniai RIMI, 250 g",
+    "price": 0.79,
+    "unitPrice": 3.16,
     "unit": "kg",
-    "oldPrice": null,
-    "promo": false,
+    "oldPrice": 1.59,
+    "promo": true,
     "validUntil": null,
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/bakaleja/kruopos/ankstiniai/avinzirniai-rimi-planet-400-g/p/816604"
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/apdorotos-darzoves/virti-avinzirniai-rimi-250-g/p/944270"
    },
    "tunas": {
     "title": "Smulk. tunas savo sultyse RIMI SMART, 185 g",
@@ -753,14 +753,14 @@
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/alkoholiniai-ir-nealkoholiniai-gerimai/alus/sviesus-alus/alus-kalnapilis-original-5-0-5-l/p/1357070"
    },
    "alus_nealk": {
-    "title": "Nealkoholinis alus BEERVILLE, 0,5l",
-    "price": 0.49,
-    "unitPrice": 0.98,
+    "title": "Nealkoholinis alus Vilkmergės, 0,41 l",
+    "price": 0.91,
+    "unitPrice": 2.22,
     "unit": "l",
     "oldPrice": null,
     "promo": false,
     "validUntil": null,
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/alkoholiniai-ir-nealkoholiniai-gerimai/nealkoholiniai-gerimai/nealkoholinis-alus/nealkoholinis-alus-beerville-0-5l/p/1371565"
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/alkoholiniai-ir-nealkoholiniai-gerimai/nealkoholiniai-gerimai/nealkoholinis-alus/nealkoholinis-alus-vilkmerges-0-41-l/p/1363599"
    },
    "sidras": {
     "title": "Nealk. obuolių sidras VOLFAS ENGELMAN, 0,5 l",
@@ -873,14 +873,14 @@
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/saldumynai-ir-uzkandziai/sausainiai-ir-vafliai/sausainiai/sausainiai-gaidelis-klasika-160-g/p/196892"
    },
    "riesutai": {
-    "title": "Žemės riešutai su svogūnais JĖGA, 200g",
+    "title": "Žemės riešutai su paprika JĖGA, 200g",
     "price": 1.59,
     "unitPrice": 7.95,
     "unit": "kg",
     "oldPrice": null,
     "promo": false,
     "validUntil": null,
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/saldumynai-ir-uzkandziai/dziovinti-vaisiai-ir-riesutai/dziovinti-riesutai-pakuotese/zemes-riesutai-su-svogunais-jega-200g/p/152531"
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/saldumynai-ir-uzkandziai/dziovinti-vaisiai-ir-riesutai/dziovinti-riesutai-pakuotese/zemes-riesutai-su-paprika-jega-200g/p/152152"
    },
    "ledai": {
     "title": "Vaniliniai ledai RIMI SMART 1l/500g",
@@ -1286,6 +1286,16 @@
    }
   },
   "lidl": {
+   "vistienos_file": {
+    "title": "Šviežia vištienos filė XXL",
+    "price": 4.99,
+    "unitPrice": null,
+    "unit": null,
+    "oldPrice": 6.89,
+    "promo": true,
+    "validUntil": null,
+    "url": "/p/sviezia-vistienos-file-xxl/p11219220"
+   },
    "mocarela": {
     "title": "DELUXE Pica su mocarela, kriaušėmis ir gorgonzola",
     "price": 3.99,
@@ -1306,6 +1316,16 @@
     "validUntil": null,
     "url": "/p/jautienos-liezuvis/p11592951"
    },
+   "majonezas": {
+    "title": "Lietuviškas Originalus majonezas",
+    "price": 1.99,
+    "unitPrice": 3.21,
+    "unit": "kg",
+    "oldPrice": null,
+    "promo": false,
+    "validUntil": null,
+    "url": "/p/lietuviskas-originalus-majonezas/p11594354"
+   },
    "lasisa": {
     "title": "ŠVIEŽIA ŽUVIS Atlantinės lašišos filė",
     "price": 11.99,
@@ -1315,6 +1335,16 @@
     "promo": true,
     "validUntil": null,
     "url": "/p/sviezia-zuvis-atlantines-lasisos-file/p11461522"
+   },
+   "varske": {
+    "title": "PILOS Pusriebė varškė XXL",
+    "price": 1.89,
+    "unitPrice": 3.44,
+    "unit": "kg",
+    "oldPrice": null,
+    "promo": false,
+    "validUntil": null,
+    "url": "/p/pilos-pusriebe-varske-xxl/p11462323"
    },
    "grietine": {
     "title": "Grietinė",
@@ -1326,15 +1356,15 @@
     "validUntil": null,
     "url": "/p/grietine/p11461626"
    },
-   "suris": {
-    "title": "Deluxe Prancūziškas kamambero sūris",
-    "price": 3.29,
-    "unitPrice": 13.16,
+   "sviestas": {
+    "title": "PILOS Sviestas 82 %",
+    "price": 0.99,
+    "unitPrice": 4.95,
     "unit": "kg",
     "oldPrice": null,
     "promo": false,
     "validUntil": null,
-    "url": "/p/deluxe-prancuziskas-kamambero-suris/p11008543"
+    "url": "/p/pilos-sviestas-82/p11461471"
    },
    "grietinele": {
     "title": "PILOS Plakamoji grietinėlė",
@@ -2405,20 +2435,20 @@
  "sources": {
   "rimi": {
    "name": "Rimi e-parduotuvė",
-   "updatedAt": "2026-12-25T11:38:32.345Z",
+   "updatedAt": "2026-12-26T11:05:24.454Z",
    "found": 89,
    "errors": 0
   },
   "norfa": {
    "name": "Norfa akcijos",
-   "updatedAt": "2026-12-25T11:38:32.345Z",
+   "updatedAt": "2026-12-26T11:05:24.454Z",
    "found": 39,
    "errors": 0
   },
   "lidl": {
    "name": "Lidl",
-   "updatedAt": "2026-12-25T11:38:32.345Z",
-   "found": 8,
+   "updatedAt": "2026-12-26T11:05:24.454Z",
+   "found": 11,
    "errors": 0
   },
   "iki": {
