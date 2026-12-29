@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T13:22:45.843Z",
+ "updatedAt": "2026-12-29T12:46:59.012Z",
  "stores": {
   "rimi": {
    "bulves": {
@@ -14,7 +14,7 @@
    },
    "morkos": {
     "title": "Lietuviškos plautos morkos, 1 kg",
-    "price": 0.33,
+    "price": 0.34,
     "unitPrice": 0.59,
     "unit": "kg",
     "oldPrice": null,
@@ -24,7 +24,7 @@
    },
    "svogunai": {
     "title": "Svogūnai d.40-60mm, kg",
-    "price": 0.27,
+    "price": 0.29,
     "unitPrice": 0.45,
     "unit": "kg",
     "oldPrice": null,
@@ -54,7 +54,7 @@
    },
    "burokeliai": {
     "title": "Lietuviški burokėliai, 1 kg",
-    "price": 0.25,
+    "price": 0.26,
     "unitPrice": 0.45,
     "unit": "kg",
     "oldPrice": null,
@@ -74,17 +74,17 @@
    },
    "agurkai": {
     "title": "Ilgavaisis agurkas RIMI, 300g",
-    "price": 0.95,
-    "unitPrice": 3.17,
+    "price": 0.99,
+    "unitPrice": 3.3,
     "unit": "kg",
-    "oldPrice": 0.99,
-    "promo": true,
+    "oldPrice": null,
+    "promo": false,
     "validUntil": null,
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/agurkai/ilgavaisis-agurkas-rimi-300g/p/815307"
    },
    "paprikos": {
     "title": "Raud. saldžiosios paprikos (80+),1kl,1kg",
-    "price": 2.42,
+    "price": 2.47,
     "unitPrice": 4.49,
     "unit": "kg",
     "oldPrice": null,
@@ -94,8 +94,8 @@
    },
    "brokoliai": {
     "title": "Brokolis RIMI, 350 g",
-    "price": 1.19,
-    "unitPrice": 3.4,
+    "price": 1.09,
+    "unitPrice": 3.11,
     "unit": "kg",
     "oldPrice": 1.69,
     "promo": true,
@@ -104,23 +104,23 @@
    },
    "cukinija": {
     "title": "Cukinija, 1 vnt.",
-    "price": 1.19,
-    "unitPrice": 1.19,
+    "price": 0.85,
+    "unitPrice": 0.85,
     "unit": "vnt",
-    "oldPrice": null,
-    "promo": false,
+    "oldPrice": 1.19,
+    "promo": true,
     "validUntil": null,
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/moliugai-ir-cukinijos/cukinija-1-vnt-/p/975517"
    },
    "grybai": {
-    "title": "Pievagrybiai RIMI, 250 g",
-    "price": 1.11,
-    "unitPrice": 4.44,
+    "title": "Pievagrybiai GRILL, 500 g",
+    "price": 2.79,
+    "unitPrice": 5.58,
     "unit": "kg",
-    "oldPrice": 1.55,
-    "promo": true,
+    "oldPrice": null,
+    "promo": false,
     "validUntil": null,
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/grybai/pievagrybiai-rimi-250-g/p/297915"
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/grybai/pievagrybiai-grill-500-g/p/966993"
    },
    "salotos": {
     "title": "Žaliosios lapinės salotos RIMI, 1vnt",
@@ -164,7 +164,7 @@
    },
    "citrinos": {
     "title": "Citrinos Mayer, 1kl, C2-3, 1 kg",
-    "price": 0.94,
+    "price": 0.96,
     "unitPrice": 1.99,
     "unit": "kg",
     "oldPrice": null,
@@ -183,14 +183,14 @@
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/mesa-ir-zuvis-/sviezia-paukstiena/vistiena/visciuku-krutineliu-file-rimi-500-g/p/813427"
    },
    "vistienos_slauneles": {
-    "title": "Višč. šlaunelės su nug. dal. RIMI SMART, 500g",
-    "price": 2.09,
-    "unitPrice": 4.18,
+    "title": "Viščiukų broilerių šlaunelės RIMI 500 g",
+    "price": 2.49,
+    "unitPrice": 4.98,
     "unit": "kg",
     "oldPrice": null,
     "promo": false,
     "validUntil": null,
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/mesa-ir-zuvis-/sviezia-paukstiena/vistiena/visc-slauneles-su-nug-dal-rimi-smart-500g/p/816017"
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/mesa-ir-zuvis-/sviezia-paukstiena/vistiena/visciuku-broileriu-slauneles-rimi-500-g/p/814728"
    },
    "malta_mesa": {
     "title": "Kiaulienos faršas, atšaldyt. RIMI SMART, 350G",
@@ -203,14 +203,14 @@
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/mesa-ir-zuvis-/malta-mesa/kiaulienos-farsas-atsaldyt-rimi-smart-350g/p/815631"
    },
    "kiauliena": {
-    "title": "Kiaulienos sprandinė be kaulo vak., 1 kg",
-    "price": 4.19,
-    "unitPrice": 3.49,
+    "title": "Atš. pjaust. kiaul. sprandinė su kaul., 1 kg",
+    "price": 1.5,
+    "unitPrice": 4.99,
     "unit": "kg",
-    "oldPrice": 4.99,
-    "promo": true,
+    "oldPrice": null,
+    "promo": false,
     "validUntil": null,
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/mesa-ir-zuvis-/sviezia-mesa/kiauliena/kiaulienos-sprandine-be-kaulo-vak-1-kg/p/811458"
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/mesa-ir-zuvis-/sviezia-mesa/kiauliena/ats-pjaust-kiaul-sprandine-su-kaul-1-kg/p/4008167"
    },
    "desreles": {
     "title": "Virtos dešrelės dešrainiams HOT DOG, 910 g",
@@ -353,14 +353,14 @@
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/salotos-ir-ju-misiniai/spinatai-200-g/p/909368"
    },
    "jautiena": {
-    "title": "Atšaldyta jautienos kulninė,1 kg",
-    "price": 21.58,
-    "unitPrice": 8.99,
+    "title": "Smulk. kiauliena ir jautiena RIMI, 20%, 500 g",
+    "price": 3.39,
+    "unitPrice": 6.78,
     "unit": "kg",
     "oldPrice": null,
     "promo": false,
     "validUntil": null,
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/mesa-ir-zuvis-/sviezia-mesa/jautiena/atsaldyta-jautienos-kulnine-1-kg/p/995346"
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/mesa-ir-zuvis-/malta-mesa/smulk-kiauliena-ir-jautiena-rimi-20-500-g/p/807987"
    },
    "majonezas": {
     "title": "Majonezas RIMI SMART, 18 % rieb., 450 g",
@@ -414,11 +414,11 @@
    },
    "kefyras": {
     "title": "Ekologiškas kefyras AUGA, 2,5 % rieb. 1 l",
-    "price": 1.89,
-    "unitPrice": 1.89,
+    "price": 1.49,
+    "unitPrice": 1.49,
     "unit": "l",
-    "oldPrice": null,
-    "promo": false,
+    "oldPrice": 1.89,
+    "promo": true,
     "validUntil": null,
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/pieno-produktai-ir-kiausiniai/kefyras-rugpienis-ir-pasukos/kefyras/ekologiskas-kefyras-auga-2-5-rieb-1-l/p/998154"
    },
@@ -443,14 +443,14 @@
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/pieno-produktai-ir-kiausiniai/varskes-produktai/grudeta-varske/grudeta-varske-su-grietinele-3-rimi-500g/p/804887"
    },
    "grietine": {
-    "title": "ŽEMAITIJOS jogurtinė grietinė, 10 %, 400 g",
-    "price": 1.39,
-    "unitPrice": 3.47,
+    "title": "Grietinė RIMI SMART, 30 % rieb., 400 g",
+    "price": 1.49,
+    "unitPrice": 3.72,
     "unit": "kg",
-    "oldPrice": 1.79,
-    "promo": true,
+    "oldPrice": null,
+    "promo": false,
     "validUntil": null,
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/pieno-produktai-ir-kiausiniai/grietine-ir-grietinele/grietine-/zemaitijos-jogurtine-grietine-10-400-g/p/272612"
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/pieno-produktai-ir-kiausiniai/grietine-ir-grietinele/grietine-/grietine-rimi-smart-30-rieb-400-g/p/814672"
    },
    "jogurtas": {
     "title": "Graikiškas jogurtas be priedų RIMI, 400 g",
@@ -603,14 +603,14 @@
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/bakaleja/konservuotas-maistas/konservuoti-avinzirniai-pupeles-ir-lesiai/raudonosios-pupeles-rimi-400-g-240-g/p/808449"
    },
    "avinzirniai": {
-    "title": "Virti avinžirniai RIMI, 250 g",
-    "price": 0.79,
-    "unitPrice": 3.16,
+    "title": "Avinžirniai GRALLA, 400 g",
+    "price": 1.49,
+    "unitPrice": 3.72,
     "unit": "kg",
-    "oldPrice": 1.59,
-    "promo": true,
+    "oldPrice": null,
+    "promo": false,
     "validUntil": null,
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/apdorotos-darzoves/virti-avinzirniai-rimi-250-g/p/944270"
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/bakaleja/kruopos/ankstiniai/avinzirniai-gralla-400-g/p/1007420"
    },
    "tunas": {
     "title": "Smulk. tunas savo sultyse RIMI SMART, 185 g",
@@ -743,14 +743,14 @@
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/bakaleja/prieskoniai/prieskoniai-ir-zoleles/kario-prieskoniai-rimi-25g/p/814493"
    },
    "alus": {
-    "title": "Alus KALNAPILIS GRAND SELECT, 5,2 %, 0,5 l",
-    "price": 1.19,
-    "unitPrice": 2.38,
+    "title": "Alus PADERBORNER HELL, 5,1 %, 0,5 l",
+    "price": 0.99,
+    "unitPrice": 1.98,
     "unit": "l",
     "oldPrice": null,
     "promo": false,
     "validUntil": null,
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/alkoholiniai-ir-nealkoholiniai-gerimai/alus/sviesus-alus/alus-kalnapilis-grand-select-5-2-0-5-l/p/1356301"
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/alkoholiniai-ir-nealkoholiniai-gerimai/alus/kitu-saliu-alus-ir-alaus-kokteiliai/alus-paderborner-hell-5-1-0-5-l/p/1375725"
    },
    "alus_nealk": {
     "title": "Nealkoholinis alus Vilkmergės, 0,41 l",
@@ -894,6 +894,26 @@
    }
   },
   "norfa": {
+   "pomidorai": {
+    "title": "Slyviniai pomidorai, 1 kg",
+    "price": 1.99,
+    "unitPrice": 1.99,
+    "unit": "kg",
+    "oldPrice": null,
+    "promo": true,
+    "validUntil": "2027-01-03",
+    "url": "https://www.norfa.lt/akcijos/"
+   },
+   "bananai": {
+    "title": "Bananai, 1 kg",
+    "price": 0.89,
+    "unitPrice": 0.89,
+    "unit": "kg",
+    "oldPrice": null,
+    "promo": true,
+    "validUntil": "2027-01-03",
+    "url": "https://www.norfa.lt/akcijos/"
+   },
    "vistienos_slauneles": {
     "title": "Virtas vištienos krūtinėlės filė arba šlaunelių mėsos kumpelis, 280 g",
     "price": 1.71,
@@ -2385,21 +2405,21 @@
  "sources": {
   "rimi": {
    "name": "Rimi e-parduotuvė",
-   "updatedAt": "2026-12-28T13:22:45.843Z",
+   "updatedAt": "2026-12-29T12:46:59.012Z",
    "found": 89,
    "errors": 0
   },
   "norfa": {
    "name": "Norfa akcijos",
-   "updatedAt": "2026-12-28T13:22:45.843Z",
-   "found": 36,
+   "updatedAt": "2026-12-29T12:46:59.012Z",
+   "found": 38,
    "errors": 0
   },
   "lidl": {
    "name": "Lidl",
-   "updatedAt": "2026-12-28T13:22:45.843Z",
+   "updatedAt": "2026-12-29T12:46:59.012Z",
    "found": 9,
-   "errors": 0
+   "errors": 1
   },
   "iki": {
    "name": "IKI (LastMile)",
