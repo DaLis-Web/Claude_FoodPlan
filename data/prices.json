@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T12:46:59.012Z",
+ "updatedAt": "2026-12-30T11:59:07.302Z",
  "stores": {
   "rimi": {
    "bulves": {
@@ -183,14 +183,14 @@
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/mesa-ir-zuvis-/sviezia-paukstiena/vistiena/visciuku-krutineliu-file-rimi-500-g/p/813427"
    },
    "vistienos_slauneles": {
-    "title": "Viščiukų broilerių šlaunelės RIMI 500 g",
-    "price": 2.49,
-    "unitPrice": 4.98,
+    "title": "Višč. šlaunelės su nug. dal. RIMI SMART, 500g",
+    "price": 2.09,
+    "unitPrice": 4.18,
     "unit": "kg",
     "oldPrice": null,
     "promo": false,
     "validUntil": null,
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/mesa-ir-zuvis-/sviezia-paukstiena/vistiena/visciuku-broileriu-slauneles-rimi-500-g/p/814728"
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/mesa-ir-zuvis-/sviezia-paukstiena/vistiena/visc-slauneles-su-nug-dal-rimi-smart-500g/p/816017"
    },
    "malta_mesa": {
     "title": "Kiaulienos faršas, atšaldyt. RIMI SMART, 350G",
@@ -273,14 +273,14 @@
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/bakaleja/miltai-ir-miltu-misiniai/kiti-miltai-ir-krakmolas/bulviu-krakmolas-rimi-smart-400-g/p/817151"
    },
    "mocarela": {
-    "title": "Sūris RIMI MOZZARELLA, 45% rieb., 125g",
-    "price": 0.85,
-    "unitPrice": 6.8,
+    "title": "Mocarelos sūris FORMAGIA 125g",
+    "price": 0.79,
+    "unitPrice": 6.32,
     "unit": "kg",
-    "oldPrice": null,
-    "promo": false,
+    "oldPrice": 1.29,
+    "promo": true,
     "validUntil": null,
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/pieno-produktai-ir-kiausiniai/suris/fetos-ir-mocarelos-suriai/suris-rimi-mozzarella-45-rieb-125g/p/805802"
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/pieno-produktai-ir-kiausiniai/suris/fetos-ir-mocarelos-suriai/mocarelos-suris-formagia-125g/p/292575"
    },
    "feta": {
     "title": "Sūris salotoms  RIMI, 40 %, 500 g",
@@ -353,14 +353,14 @@
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/salotos-ir-ju-misiniai/spinatai-200-g/p/909368"
    },
    "jautiena": {
-    "title": "Smulk. kiauliena ir jautiena RIMI, 20%, 500 g",
-    "price": 3.39,
-    "unitPrice": 6.78,
+    "title": "Atš. jautienos šonkauliai GRYNUOLIAI, 1 kg",
+    "price": 13.49,
+    "unitPrice": 8.99,
     "unit": "kg",
     "oldPrice": null,
     "promo": false,
     "validUntil": null,
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/mesa-ir-zuvis-/malta-mesa/smulk-kiauliena-ir-jautiena-rimi-20-500-g/p/807987"
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/mesa-ir-zuvis-/sviezia-mesa/jautiena/ats-jautienos-sonkauliai-grynuoliai-1-kg/p/4006691"
    },
    "majonezas": {
     "title": "Majonezas RIMI SMART, 18 % rieb., 450 g",
@@ -2405,21 +2405,21 @@
  "sources": {
   "rimi": {
    "name": "Rimi e-parduotuvė",
-   "updatedAt": "2026-12-29T12:46:59.012Z",
+   "updatedAt": "2026-12-30T11:59:07.302Z",
    "found": 89,
    "errors": 0
   },
   "norfa": {
    "name": "Norfa akcijos",
-   "updatedAt": "2026-12-29T12:46:59.012Z",
+   "updatedAt": "2026-12-30T11:59:07.302Z",
    "found": 38,
    "errors": 0
   },
   "lidl": {
    "name": "Lidl",
-   "updatedAt": "2026-12-29T12:46:59.012Z",
+   "updatedAt": "2026-12-30T11:59:07.302Z",
    "found": 9,
-   "errors": 1
+   "errors": 0
   },
   "iki": {
    "name": "IKI (LastMile)",
