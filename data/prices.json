@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T12:56:50.052Z",
+ "updatedAt": "2027-01-02T11:36:29.812Z",
  "stores": {
   "rimi": {
    "bulves": {
@@ -313,14 +313,14 @@
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/bakaleja/kruopos/ankstiniai/skaldyti-zirniai-rimi-smart-800-g/p/808414"
    },
    "mesainiu_bandeles": {
-    "title": "Mėsainių bandelės STREET FOOD, 160 g",
-    "price": 1.89,
-    "unitPrice": 11.81,
+    "title": "Brioche mėsainių bandelės, 280g",
+    "price": 3.29,
+    "unitPrice": 11.75,
     "unit": "kg",
     "oldPrice": null,
     "promo": false,
     "validUntil": null,
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/duonos-gaminiai-/duona/mesainiu-ir-porcijines-duoneles/mesainiu-bandeles-street-food-160-g/p/998805"
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/duonos-gaminiai-/duona/mesainiu-ir-porcijines-duoneles/brioche-mesainiu-bandeles-280g/p/946865"
    },
    "pomidoru_padazas": {
     "title": "TRADICINIS pomidorų padažas, 480g",
@@ -1286,26 +1286,6 @@
     "validUntil": null,
     "url": "/p/sviezia-vistienos-file-xxl/p11219220"
    },
-   "kumpis": {
-    "title": "DELUXE Serrano kumpis „Gran Reserva“",
-    "price": 3.99,
-    "unitPrice": 26.6,
-    "unit": "kg",
-    "oldPrice": null,
-    "promo": false,
-    "validUntil": null,
-    "url": "/p/deluxe-serrano-kumpis-gran-reserva/p11274013"
-   },
-   "mocarela": {
-    "title": "DELUXE Pica su mocarela, kriaušėmis ir gorgonzola",
-    "price": 3.99,
-    "unitPrice": 9.98,
-    "unit": "kg",
-    "oldPrice": null,
-    "promo": false,
-    "validUntil": null,
-    "url": "/p/deluxe-pica-su-mocarela-kriausemis-ir-gorgonzola/p11007849"
-   },
    "majonezas": {
     "title": "Lietuviškas Originalus majonezas",
     "price": 1.99,
@@ -1336,16 +1316,6 @@
     "validUntil": null,
     "url": "/p/grietine-30/p11454039"
    },
-   "suris": {
-    "title": "Deluxe Prancūziškas kamambero sūris",
-    "price": 3.29,
-    "unitPrice": 13.16,
-    "unit": "kg",
-    "oldPrice": null,
-    "promo": false,
-    "validUntil": null,
-    "url": "/p/deluxe-prancuziskas-kamambero-suris/p11008543"
-   },
    "sviestas": {
     "title": "PILOS Sviestas 82 %",
     "price": 0.99,
@@ -1355,16 +1325,6 @@
     "promo": false,
     "validUntil": null,
     "url": "/p/pilos-sviestas-82/p11461471"
-   },
-   "medus": {
-    "title": "DELUXE Akacijų medus su koriu",
-    "price": 9.99,
-    "unitPrice": 19.98,
-    "unit": "kg",
-    "oldPrice": null,
-    "promo": false,
-    "validUntil": null,
-    "url": "/p/deluxe-akaciju-medus-su-koriu/p11030805"
    }
   },
   "iki": {
@@ -2405,21 +2365,21 @@
  "sources": {
   "rimi": {
    "name": "Rimi e-parduotuvė",
-   "updatedAt": "2027-01-01T12:56:50.052Z",
+   "updatedAt": "2027-01-02T11:36:29.812Z",
    "found": 89,
    "errors": 0
   },
   "norfa": {
    "name": "Norfa akcijos",
-   "updatedAt": "2027-01-01T12:56:50.052Z",
+   "updatedAt": "2027-01-02T11:36:29.812Z",
    "found": 38,
    "errors": 0
   },
   "lidl": {
    "name": "Lidl",
-   "updatedAt": "2027-01-01T12:56:50.052Z",
-   "found": 9,
-   "errors": 0
+   "updatedAt": "2027-01-02T11:36:29.812Z",
+   "found": 5,
+   "errors": 1
   },
   "iki": {
    "name": "IKI (LastMile)",
